@@ -1,0 +1,326 @@
+{
+  "auto-print": {
+    "w": 849,
+    "h": 530
+  },
+  "building-gate": {
+    "w": 876,
+    "h": 529
+  },
+  "building": {
+    "w": 882,
+    "h": 530
+  },
+  "cutting-2": {
+    "w": 1318,
+    "h": 974
+  },
+  "cutting": {
+    "w": 1316,
+    "h": 895
+  },
+  "dyeing": {
+    "w": 838,
+    "h": 545
+  },
+  "embroidery": {
+    "w": 876,
+    "h": 556
+  },
+  "etp": {
+    "w": 894,
+    "h": 520
+  },
+  "ironing": {
+    "w": 1302,
+    "h": 922
+  },
+  "knitting-creel": {
+    "w": 1207,
+    "h": 986
+  },
+  "knitting-floor": {
+    "w": 862,
+    "h": 553
+  },
+  "knitting-machine": {
+    "w": 770,
+    "h": 520
+  },
+  "print-table": {
+    "w": 1486,
+    "h": 996
+  },
+  "sewing-2": {
+    "w": 1322,
+    "h": 995
+  },
+  "sewing": {
+    "w": 1322,
+    "h": 879
+  },
+  "showroom-2": {
+    "w": 752,
+    "h": 479
+  },
+  "showroom": {
+    "w": 739,
+    "h": 461
+  },
+  "slitter": {
+    "w": 839,
+    "h": 556
+  },
+  "washing-dryers": {
+    "w": 863,
+    "h": 598
+  },
+  "washing-hydro": {
+    "w": 894,
+    "h": 642
+  },
+  "washing-line": {
+    "w": 909,
+    "h": 611
+  },
+  "washing-machines": {
+    "w": 904,
+    "h": 632
+  },
+  "washing-sample": {
+    "w": 905,
+    "h": 614
+  },
+  "cargo-pier": {
+    "w": 1800,
+    "h": 1200
+  },
+  "containers": {
+    "w": 1800,
+    "h": 1199
+  },
+  "cotton-boll": {
+    "w": 1800,
+    "h": 2400
+  },
+  "cotton-ripe": {
+    "w": 1800,
+    "h": 1088
+  },
+  "fabric-white": {
+    "w": 1800,
+    "h": 2249
+  },
+  "factory-machinery": {
+    "w": 1800,
+    "h": 850
+  },
+  "knit-texture": {
+    "w": 1800,
+    "h": 2700
+  },
+  "machines-row": {
+    "w": 1800,
+    "h": 1201
+  },
+  "thread-machine": {
+    "w": 1800,
+    "h": 1202
+  },
+  "tshirts-folded": {
+    "w": 1800,
+    "h": 3200
+  },
+  "yarn-rolls": {
+    "w": 1800,
+    "h": 1200
+  },
+  "unit-garments": {
+    "w": 747,
+    "h": 420
+  },
+  "unit-knitting": {
+    "w": 747,
+    "h": 420
+  },
+  "unit-printing": {
+    "w": 747,
+    "h": 420
+  },
+  "products/knit-1": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-10": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-11": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-12": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-13": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-14": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-15": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-16": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-17": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-18": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-19": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-2": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-20": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-21": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-22": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-23": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-24": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-25": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-26": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-27": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-28": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-29": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-3": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-30": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-31": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-32": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-33": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-34": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-35": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-36": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-37": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-38": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-39": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-4": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-40": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-41": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-42": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-43": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-44": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-5": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-6": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-7": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-8": {
+    "w": 720,
+    "h": 893
+  },
+  "products/knit-9": {
+    "w": 720,
+    "h": 893
+  }
+}

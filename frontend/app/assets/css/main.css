@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@theme {
+  --font-head: "Archivo", "Segoe UI", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Greens sampled from the GL logo, set on near-black like most knit exporters' sites. */
+  --color-leaf: #0a8a3c;
+  --color-leaf-2: #087232;
+  --color-lime: #a6d63c;
+  --color-ink: #101512;
+  --color-coal: #171d19;
+  --color-coal-2: #20271f;
+  --color-paper: #f4f6f1;
+  --color-line: #e2e6dd;
+  --color-body: #4a5249;
+  --color-mute: #8d968b;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --container-site: 1320px;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-padding-top: 96px;
+    overflow-x: clip;
+  }
+  body {
+    @apply bg-white font-sans text-[16px] leading-[1.7] text-body;
+  }
+  h1, h2, h3, h4 {
+    @apply font-head font-bold text-ink;
+    line-height: 1.08;
+    letter-spacing: -0.015em;
+  }
+  ::selection {
+    background: var(--color-leaf);
+    color: #fff;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-lime);
+    outline-offset: 3px;
+  }
+}
+
+@utility btn {
+  @apply relative inline-flex items-center justify-center gap-2.5 overflow-hidden rounded-full px-7 py-3.5 font-head text-[15px] font-semibold tracking-wide transition duration-300;
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-(--container-site) px-5 sm:px-8;
+  }
+  /* wide, heavy display type for section titles */
+  .display {
+    font-stretch: 118%;
+    @apply font-head font-extrabold uppercase tracking-[0.01em];
+  }
+  .h-section {
+    @apply text-[34px] sm:text-[44px] lg:text-[54px];
+  }
+  .lead {
+    @apply text-[17px] leading-[1.75] sm:text-[18px];
+  }
+  .btn-leaf {
+    @apply btn bg-leaf text-white hover:bg-leaf-2;
+  }
+  .btn-lime {
+    @apply btn bg-lime text-ink hover:bg-white;
+  }
+  .btn-line {
+    @apply btn border border-white/40 text-white hover:border-white hover:bg-white hover:text-ink;
+  }
+  .btn-dark {
+    @apply btn border border-ink/20 text-ink hover:border-ink hover:bg-ink hover:text-white;
+  }
+  .link-arrow {
+    @apply inline-flex items-center gap-2 font-head font-semibold text-leaf transition-all hover:gap-3.5;
+  }
+  .field {
+    @apply w-full rounded-lg border border-line bg-white px-4 py-3 text-[15px] text-ink outline-none transition placeholder:text-mute focus:border-leaf focus:ring-4 focus:ring-leaf/10;
+  }
+  .label {
+    @apply mb-1.5 block text-[13px] font-medium text-ink;
+  }
+  .spec th {
+    @apply w-[42%] py-3 pr-4 text-left align-top text-[14px] font-medium text-mute;
+  }
+  .spec td {
+    @apply py-3 text-[15px] text-ink;
+  }
+  .spec tr {
+    @apply border-b border-line;
+  }
+}
+
+/* reveal: hidden only when JS is running */
+.js [data-reveal=""] { opacity: 0; transform: translateY(32px); }
+.js [data-reveal="clip"] { clip-path: inset(100% 0 0 0); }
+.js [data-split] { visibility: hidden; }
+.split-line { padding-bottom: 0.06em; }
+
+.page-enter-active, .page-leave-active { transition: opacity .35s ease; }
+.page-enter-from, .page-leave-to { opacity: 0; }
+
+/* light sweep across solid buttons */
+.btn-leaf::after, .btn-lime::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 -60%;
+  width: 45%;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,.4), transparent);
+  transform: skewX(-20deg);
+  transition: left .8s var(--ease-out-soft);
+  pointer-events: none;
+}
+.btn-leaf:hover::after, .btn-lime:hover::after { left: 125%; }
+
+/* thin concentric rings, like ripples on a dye bath (dark intro sections) */
+.rings {
+  background-image:
+    radial-gradient(circle at 18% 50%, transparent 0 239px, rgba(255,255,255,.07) 240px 241px, transparent 242px),
+    radial-gradient(circle at 18% 50%, transparent 0 379px, rgba(255,255,255,.05) 380px 381px, transparent 382px),
+    radial-gradient(circle at 86% 40%, transparent 0 299px, rgba(255,255,255,.06) 300px 301px, transparent 302px),
+    radial-gradient(circle at 86% 40%, transparent 0 459px, rgba(255,255,255,.04) 460px 461px, transparent 462px);
+}
+
+/* knit stitch texture (tiny v-shapes), used very faintly on light sections */
+.knit {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='14' viewBox='0 0 16 14'%3E%3Cpath d='M1 1l7 7 7-7M1 7l7 7 7-7' fill='none' stroke='%230a8a3c' stroke-opacity='.07' stroke-width='1.2'/%3E%3C/svg%3E");
+}
+
+@keyframes marquee { to { transform: translateX(-50%); } }
+.marquee { animation: marquee 50s linear infinite; }
+.marquee-rev { animation: marquee 56s linear infinite reverse; }
+.marquee-wrap:hover .marquee, .marquee-wrap:hover .marquee-rev { animation-play-state: paused; }
+
+@keyframes scroll-cue { 0% { transform: translateY(-100%); } 100% { transform: translateY(200%); } }
+.scroll-cue { animation: scroll-cue 2.2s var(--ease-out-soft) infinite; }
+
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+.spin-slow { animation: spin-slow 28s linear infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee, .marquee-rev, .scroll-cue, .spin-slow { animation: none; }
+}

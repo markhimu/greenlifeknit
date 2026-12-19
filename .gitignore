@@ -1,0 +1,22 @@
+# dependencies & build output
+node_modules/
+.nuxt/
+.output/
+dist
+.data/
+.cache/
+.wrangler/
+
+# env & logs
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+
+# large source material kept local only (originals of what is already in public/)
+frontend/raw/video/
+frontend/raw/oldpdf/
+frontend/raw/pdf/
+frontend/raw/site/profile.pdf
