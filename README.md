@@ -1,4 +1,4 @@
-# Green Life Knittex Ltd. — website
+# Green Life Knit Composite Ltd. — website
 
 Front-end redesign of greenlifeknittex.com. Nuxt 4 + Tailwind CSS 4 + GSAP, generated as a static site
 for Cloudflare. A Laravel API is planned once the design is approved (see `backend/README.md`).
@@ -53,9 +53,9 @@ Either option works.
 
 ## CONFIRM with the client before going live
 
-The 2026 profile is titled **Green Life Knit Composite Ltd.**, while the site is for **Green Life Knittex Ltd.**
-As instructed, the site uses the profile's content under the Knittex name. The current Knittex website and its
-own profile say different things in several places:
+The site now uses the name **Green Life Knit Composite Ltd.** (client decision, 2026-12-20), matching the 2026
+profile, and takes its content from that profile. The domain is still greenlifeknittex.com, and the current
+greenlifeknittex.com site and its own profile say different things in several places:
 
 | Item | On the new site (from the 2026 profile) | Current greenlifeknittex.com |
 | --- | --- | --- |
@@ -75,6 +75,6 @@ Also check:
   machines and product photos, not stated in the profile.
 - Client logos are the 36 shown on the current site. The 2026 profile lists another set (JAKO, s.Oliver,
   Kappa, Tom Tailor, Cortefiel, Scalpers...). Pick one list.
-- The downloadable PDF in `public/downloads` is the 2026 profile, which says "Green Life Knit Composite Ltd."
-  on every page.
+- Domain: the site is configured for greenlifeknittex.com (`company.web` in `site.ts`). Change it if the
+  Knit Composite name gets its own domain.
 - The inquiry form opens the visitor's email app until the Laravel endpoint exists.

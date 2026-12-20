@@ -1,7 +1,7 @@
 import tailwindcss from '@tailwindcss/vite'
 
 const description =
-  'Green Life Knittex Ltd. is a knit composite garment exporter in Ashulia, Dhaka: knitting, dyeing, printing, embroidery, washing and sewing under one roof, shipping to the USA, Europe and Canada.'
+  'Green Life Knit Composite Ltd. is a knit composite garment exporter in Ashulia, Dhaka: knitting, dyeing, printing, embroidery, washing and sewing under one roof, shipping to the USA, Europe and Canada.'
 
 export default defineNuxtConfig({
   compatibilityDate: '2026-11-01',
@@ -16,13 +16,13 @@ export default defineNuxtConfig({
     head: {
       htmlAttrs: { lang: 'en' },
       title: 'Knit Composite Garment Manufacturer in Bangladesh',
-      titleTemplate: '%s | Green Life Knittex Ltd.',
+      titleTemplate: '%s | Green Life Knit Composite Ltd.',
       meta: [
         { name: 'viewport', content: 'width=device-width, initial-scale=1, viewport-fit=cover' },
         { name: 'theme-color', content: '#101512' },
         { name: 'description', content: description },
         { property: 'og:type', content: 'website' },
-        { property: 'og:site_name', content: 'Green Life Knittex Ltd.' },
+        { property: 'og:site_name', content: 'Green Life Knit Composite Ltd.' },
         { property: 'og:description', content: description },
         { property: 'og:image', content: '/images/knitting-machine.webp' },
         { name: 'twitter:card', content: 'summary_large_image' },

@@ -3,7 +3,7 @@ import { company, units } from '~/data/site'
 
 useSeoMeta({
   title: 'Facilities: Knitting, Dyeing, Printing, Embroidery, Washing',
-  description: 'Inside Green Life Knittex: 36 circular and 12 flat knitting machines, 12,000 kg/day dyeing, 30,000 pcs/day sewing, M&R auto print, embroidery, garment washing and a biological ETP.',
+  description: 'Inside Green Life Knit Composite: 36 circular and 12 flat knitting machines, 12,000 kg/day dyeing, 30,000 pcs/day sewing, M&R auto print, embroidery, garment washing and a biological ETP.',
 })
 
 const active = ref(units[0]!.id)

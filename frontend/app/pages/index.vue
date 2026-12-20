@@ -3,7 +3,7 @@ import { about, capacities, certifications, directors, productCats, products } f
 
 useSeoMeta({
   title: 'Knit Composite Garment Manufacturer in Bangladesh',
-  ogTitle: 'Green Life Knittex Ltd. | One Stop Knit Solution',
+  ogTitle: 'Green Life Knit Composite Ltd. | One Stop Knit Solution',
 })
 
 // two shots per category: the second fades in on hover

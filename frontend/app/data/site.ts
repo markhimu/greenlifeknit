@@ -4,7 +4,7 @@
 // Anything marked CONFIRM differs between the two sources. See README.md.
 
 export const company = {
-  name: 'Green Life Knittex Ltd.',
+  name: 'Green Life Knit Composite Ltd.',
   short: 'Green Life',
   tagline: 'One Stop Knit Solution',
   founded: 2010,
@@ -54,7 +54,7 @@ export const stats = [
 
 export const about = {
   intro:
-    'Green Life Knittex Ltd. is a 100% export-oriented garment manufacturer. We knit, dye, print, embroider, wash and sew in our own factories in Ashulia, Dhaka, and ship finished knitwear to brands in the USA, Europe and Canada.',
+    'Green Life Knit Composite Ltd. is a 100% export-oriented garment manufacturer. We knit, dye, print, embroider, wash and sew in our own factories in Ashulia, Dhaka, and ship finished knitwear to brands in the USA, Europe and Canada.',
   body: [
     'We make honest, well-made garments and fabric for the fashion and clothing industry. Working as a reliable supplier to global brands has let us find our own place in the export business, and we keep the same high standard of compliance in every concern of the group, however small. Buyers tell us that is one of the main reasons they stay.',
     'Our range covers men, women and kids, in apparel and accessories, and follows the market season by season. Since day one we have promised on-time delivery at the quality agreed. All of our factories stand on land the company owns, with a combined capacity of 15 million garments a year.',

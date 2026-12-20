@@ -3,7 +3,7 @@ import { productCats, products, type ProductCat } from '~/data/site'
 
 useSeoMeta({
   title: 'Knitwear Products: Polos, T-shirts, Hoodies, Sweatshirts',
-  description: 'Knit garments made by Green Life Knittex: polo shirts, printed T-shirts, hoodies, zip jackets and sweatshirts for men, women and kids.',
+  description: 'Knit garments made by Green Life Knit Composite: polo shirts, printed T-shirts, hoodies, zip jackets and sweatshirts for men, women and kids.',
 })
 
 const route = useRoute()

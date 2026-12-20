@@ -3,7 +3,7 @@ import { certifications, principles, welfare } from '~/data/site'
 
 useSeoMeta({
   title: 'Sustainability, Compliance and Certifications',
-  description: 'Green Life Knittex certifications and audits: amfori BSCI, WRAP, SMETA, RSC, CTPAT, OEKO-TEX, GOTS, GRS, OCS, RCS, Better Cotton, ZDHC Gateway, ISO 14001 and Higg Index. Our labour, safety and environment practices.',
+  description: 'Green Life Knit Composite certifications and audits: amfori BSCI, WRAP, SMETA, RSC, CTPAT, OEKO-TEX, GOTS, GRS, OCS, RCS, Better Cotton, ZDHC Gateway, ISO 14001 and Higg Index. Our labour, safety and environment practices.',
 })
 
 const pillars = [

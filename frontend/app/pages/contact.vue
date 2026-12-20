@@ -3,7 +3,7 @@ import { company, management, productCats } from '~/data/site'
 
 useSeoMeta({
   title: 'Contact Us and Send an Inquiry',
-  description: 'Contact Green Life Knittex Ltd.: head office in Uttara, Dhaka and factory in Tongabari, Ashulia, Savar. Send a knitwear inquiry or request a sample.',
+  description: 'Contact Green Life Knit Composite Ltd.: head office in Uttara, Dhaka and factory in Tongabari, Ashulia, Savar. Send a knitwear inquiry or request a sample.',
 })
 
 const form = reactive({ name: '', company: '', email: '', phone: '', country: '', product: '', quantity: '', message: '' })

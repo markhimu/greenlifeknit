@@ -3,7 +3,7 @@ import { about, company, directors, management, stats, timeline, values } from '
 
 useSeoMeta({
   title: 'About Us, Vision and Leadership',
-  description: 'Green Life Knittex Ltd.: a 100% export-oriented knit composite manufacturer in Ashulia, Dhaka since 2010. Our story, vision, quality mission, values and leadership.',
+  description: 'Green Life Knit Composite Ltd.: a 100% export-oriented knit composite manufacturer in Ashulia, Dhaka since 2010. Our story, vision, quality mission, values and leadership.',
 })
 </script>
 
