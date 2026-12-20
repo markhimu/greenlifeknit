@@ -59,7 +59,7 @@
     @apply font-head font-extrabold uppercase tracking-[0.01em];
   }
   .h-section {
-    @apply text-[34px] sm:text-[44px] lg:text-[54px];
+    @apply text-[clamp(26px,8vw,34px)] sm:text-[44px] lg:text-[54px];
   }
   .lead {
     @apply text-[17px] leading-[1.75] sm:text-[18px];

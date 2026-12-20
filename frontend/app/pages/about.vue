@@ -134,14 +134,14 @@ useSeoMeta({
     <section id="leadership" class="scroll-mt-20 py-24 sm:py-32">
       <div class="wrap">
         <h2 v-split class="display h-section">Board of directors</h2>
-        <div v-reveal class="mt-14 grid gap-8 sm:grid-cols-3">
-          <article v-for="d in directors" :key="d.name" data-stagger class="group rounded-3xl bg-paper p-8 text-center transition duration-500 hover:-translate-y-1.5 hover:bg-white hover:shadow-[0_30px_60px_-30px_rgba(16,21,18,.35)]">
+        <div v-reveal class="mt-14 grid gap-6 md:grid-cols-3 lg:gap-8">
+          <article v-for="d in directors" :key="d.name" data-stagger class="group min-w-0 rounded-3xl bg-paper px-5 py-8 text-center sm:p-8 transition duration-500 hover:-translate-y-1.5 hover:bg-white hover:shadow-[0_30px_60px_-30px_rgba(16,21,18,.35)]">
             <div class="mx-auto aspect-square w-44 overflow-hidden rounded-full ring-4 ring-white transition duration-500 group-hover:ring-lime">
               <img :src="`/images/people/${d.img}.webp`" :alt="d.name" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-105">
             </div>
             <h3 class="mt-6 font-head text-[22px] font-semibold">{{ d.name }}</h3>
             <p class="mt-1 text-leaf">{{ d.role }}</p>
-            <a :href="`mailto:${d.email}`" class="mt-4 inline-flex items-center gap-2 text-[14px] text-body transition hover:text-leaf"><AppIcon name="mail" :size="15" />{{ d.email }}</a>
+            <a :href="`mailto:${d.email}`" class="mt-4 inline-flex max-w-full items-center gap-2 text-[14px] text-body transition hover:text-leaf"><AppIcon name="mail" :size="15" class="shrink-0" /><span class="break-all">{{ d.email }}</span></a>
           </article>
         </div>
 
