@@ -54,7 +54,7 @@ const toTop = () => window.scrollTo({ top: 0, behavior: 'smooth' })
             Made with
             <svg class="credit-heart size-[15px] text-[#ff3b3b]" viewBox="0 0 24 24" fill="currentColor" aria-label="love" role="img"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.9 4.5 6.7 4.5c2.1 0 3.6 1.1 4.6 2.6.3.5 1.1.5 1.4 0 1-1.5 2.5-2.6 4.6-2.6 3.8 0 5.8 4.1 4.3 7.4C19.5 16.4 12 21 12 21Z" /></svg>
             by
-            <a href="https://creativetechpark.com/" title="Web Design Company in Bangladesh" target="_blank" rel="noopener" class="font-medium text-[#ff5a5a] transition hover:text-white">Creative Tech Park</a>
+            <a href="https://creativetechpark.com/" title="Web Design Company in Bangladesh" target="_blank" rel="noopener" class="font-medium text-lime transition hover:text-white">Creative Tech Park</a>
           </p>
           <button type="button" class="group inline-flex items-center gap-2 transition hover:text-lime" @click="toTop">
             {{ footer.backToTop }}
