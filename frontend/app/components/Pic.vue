@@ -1,28 +1,33 @@
 <script setup lang="ts">
-import manifest from '~/data/images.json'
-
+// `name` is an image shipped in public/images (with a 760px copy for small screens) or the URL of a photo
+// uploaded in the admin panel.
 const props = withDefaults(defineProps<{
   name: string
   alt: string
   sizes?: string
   eager?: boolean
-}>(), { sizes: '100vw', eager: false })
+  fit?: 'cover' | 'contain'
+}>(), { sizes: '100vw', eager: false, fit: 'cover' })
 
-const dims = computed(() => (manifest as Record<string, { w: number; h: number }>)[props.name] ?? { w: 1600, h: 1067 })
-const srcset = computed(() => `/images/${props.name}-sm.webp 760w, /images/${props.name}.webp ${Math.max(dims.value.w, 761)}w`)
+const dims = computed(() => imgSize(props.name))
+const srcset = computed(() => (hasSmall(props.name)
+  ? `${imgSrc(props.name, true)} 760w, ${imgSrc(props.name)} ${Math.max(dims.value.w, 761)}w`
+  : undefined))
 </script>
 
 <template>
   <img
-    :src="`/images/${name}.webp`"
+    v-if="name"
+    :src="imgSrc(name)"
     :srcset="srcset"
-    :sizes="sizes"
+    :sizes="srcset ? sizes : undefined"
     :width="dims.w"
     :height="dims.h"
     :alt="alt"
     :loading="eager ? 'eager' : 'lazy'"
     :fetchpriority="eager ? 'high' : undefined"
     decoding="async"
-    class="h-full w-full object-cover"
+    class="h-full w-full"
+    :class="fit === 'contain' ? 'object-contain' : 'object-cover'"
   >
 </template>

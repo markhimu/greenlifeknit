@@ -1,0 +1,2505 @@
+{
+ "exportedAt": "2026-12-27T20:16:57.210Z",
+ "sections": {
+  "company": {
+   "name": "Green Life Knit Composite Ltd.",
+   "short": "Green Life",
+   "tagline": "One Stop Knit Solution",
+   "logo": "/images/logo.png",
+   "favicon": "/favicon.png",
+   "logoLine1": "Green Life Knit",
+   "logoLine2": "Composite Ltd.",
+   "founded": 2010,
+   "web": "greenlifeknittex.com",
+   "email": "info@greenlifebd.com",
+   "phone": "+88 09612-451500",
+   "location": "Ashulia, Savar, Dhaka",
+   "profilePdf": "/downloads/green-life-company-profile-2026.pdf",
+   "offices": [
+    {
+     "title": "Head office",
+     "lines": [
+      "House 16, Road 19, Sector 4",
+      "Uttara, Dhaka 1230, Bangladesh"
+     ],
+     "phone": "+88 09612-451500",
+     "fax": "",
+     "email": "info@greenlifebd.com"
+    },
+    {
+     "title": "Factory",
+     "lines": [
+      "Tongabari, Ashulia",
+      "Savar, Dhaka, Bangladesh"
+     ],
+     "phone": "+88 09612-990088",
+     "fax": "+88 02 7913989",
+     "email": "info@greenlifebd.com"
+    }
+   ],
+   "mapQuery": "Tongabari, Ashulia, Savar, Dhaka",
+   "markets": [
+    "USA",
+    "Europe",
+    "Canada"
+   ]
+  },
+  "nav": [
+   {
+    "label": "Home",
+    "to": "/"
+   },
+   {
+    "label": "About",
+    "to": "/about"
+   },
+   {
+    "label": "Facilities",
+    "to": "/facilities"
+   },
+   {
+    "label": "Products",
+    "to": "/products"
+   },
+   {
+    "label": "Sustainability",
+    "to": "/sustainability"
+   },
+   {
+    "label": "Contact",
+    "to": "/contact"
+   }
+  ],
+  "stats": [
+   {
+    "value": "2010",
+    "label": "Year established"
+   },
+   {
+    "value": "2,800",
+    "label": "People on our floors"
+   },
+   {
+    "value": "15M",
+    "label": "Garments a year"
+   },
+   {
+    "value": "$54M",
+    "label": "Annual turnover (USD)"
+   }
+  ],
+  "seo": {
+   "siteName": "Green Life Knit Composite Ltd.",
+   "description": "Green Life Knit Composite Ltd. is a knit composite garment exporter in Ashulia, Dhaka: knitting, dyeing, printing, embroidery, washing and sewing under one roof, shipping to the USA, Europe and Canada.",
+   "shareImage": "knitting-machine"
+  },
+  "header": {
+   "inquiryLabel": "Send an inquiry",
+   "inquiryLink": "/contact#inquiry",
+   "profileLabel": "Company profile"
+  },
+  "footer": {
+   "text": "Knit composite garment manufacturer and exporter from Ashulia, Dhaka. Knitting, dyeing, printing, embroidery, washing and sewing, all under one roof since 2010.",
+   "profileLabel": "Company profile (PDF)",
+   "menuTitle": "Company",
+   "facilitiesTitle": "Facilities",
+   "wordmark": "Green Life",
+   "rights": "All rights reserved.",
+   "backToTop": "Back to top"
+  },
+  "cta": {
+   "title": "Planning your next knit programme?",
+   "text": "Send us the tech pack or a reference sample. Our merchandising team replies with fabric options, a costing and a sampling date.",
+   "buttonLabel": "Start an inquiry",
+   "buttonLink": "/contact#inquiry",
+   "image": "knit-texture"
+  },
+  "labels": {
+   "breadcrumbHome": "Home",
+   "openMenu": "Open menu",
+   "closeMenu": "Close menu",
+   "pauseVideo": "Pause background video",
+   "playVideo": "Play background video",
+   "enlargePhoto": "Enlarge photo",
+   "close": "Close",
+   "previous": "Previous",
+   "next": "Next",
+   "skipToContent": "Skip to content"
+  },
+  "errorPage": {
+   "notFoundTitle": "This page has dropped a stitch.",
+   "otherTitle": "Something went wrong.",
+   "text": "The page you were looking for has moved or never existed.",
+   "buttonLabel": "Back to home",
+   "image": "knitting-floor"
+  },
+  "home": {
+   "seoTitle": "Knit Composite Garment Manufacturer in Bangladesh",
+   "seoDescription": "Green Life Knit Composite Ltd. is a knit composite garment exporter in Ashulia, Dhaka: knitting, dyeing, printing, embroidery, washing and sewing under one roof, shipping to the USA, Europe and Canada.",
+   "hero": {
+    "line1": "Knit to finish,",
+    "line2": "under one roof.",
+    "highlight": "roof.",
+    "text": "Knitting, dyeing, printing, embroidery, washing and sewing in our own factories in Ashulia, Dhaka. Knitwear for brands in the USA, Europe and Canada.",
+    "buttonLabel": "See our facilities",
+    "buttonLink": "/facilities",
+    "profileLabel": "Company profile",
+    "video": "/video/hero.mp4",
+    "poster": "/video/hero-poster.jpg"
+   },
+   "intro": {
+    "title": "A knitwear exporter that owns every step",
+    "text": "Green Life Knit Composite Ltd. is a 100% export-oriented garment manufacturer. We knit, dye, print, embroider, wash and sew in our own factories in Ashulia, Dhaka, and ship finished knitwear to brands in the USA, Europe and Canada.",
+    "more": "We make honest, well-made garments and fabric for the fashion and clothing industry. Working as a reliable supplier to global brands has let us find our own place in the export business, and we keep the same high standard of compliance in every concern of the group, however small. Buyers tell us that is one of the main reasons they stay.",
+    "buttonLabel": "About Green Life",
+    "boardLabel": "Meet the board",
+    "image": "building",
+    "imageAlt": "Green Life factory building in Ashulia",
+    "image2": "showroom",
+    "image2Alt": "Sample showroom and buyer meeting room",
+    "seal": "ONE STOP KNIT SOLUTION • SINCE 2010 •",
+    "sealBadge": "GL"
+   },
+   "capacities": {
+    "title": "What our floors turn out every day",
+    "linkLabel": "All facilities and machinery",
+    "tiles": [
+     {
+      "value": "12,000",
+      "unit": "kg / day",
+      "title": "Knitting",
+      "image": "knitting-machine",
+      "link": "/facilities#knitting"
+     },
+     {
+      "value": "12,000",
+      "unit": "kg / day",
+      "title": "Dyeing & finishing",
+      "image": "dyeing",
+      "link": "/facilities#dyeing"
+     },
+     {
+      "value": "30,000",
+      "unit": "pcs / day",
+      "title": "Sewing & finishing",
+      "image": "sewing",
+      "link": "/facilities#sewing"
+     },
+     {
+      "value": "20,000",
+      "unit": "pcs / day",
+      "title": "Embroidery",
+      "image": "embroidery",
+      "link": "/facilities#embroidery"
+     },
+     {
+      "value": "11,500",
+      "unit": "pcs / day",
+      "title": "Garment washing",
+      "image": "washing-machines",
+      "link": "/facilities#washing"
+     },
+     {
+      "value": "6",
+      "unit": "M&R auto lines",
+      "title": "Printing",
+      "image": "auto-print",
+      "link": "/facilities#printing"
+     },
+     {
+      "value": "400",
+      "unit": "samples / day",
+      "title": "Sampling & cutting",
+      "image": "cutting",
+      "link": "/facilities#sewing"
+     },
+     {
+      "value": "ETP",
+      "unit": "biological, on site",
+      "title": "Water treatment",
+      "image": "etp",
+      "link": "/facilities#etp"
+     }
+    ]
+   },
+   "process": {
+    "title": "From yarn cone to export carton",
+    "text": "Eight steps, one compound. Keeping every process in-house is how we hold quality and lead times without waiting on outside mills.",
+    "steps": [
+     {
+      "title": "Yarn",
+      "text": "Cotton, organic, recycled and blended yarn in from certified spinners.",
+      "image": "yarn-rolls"
+     },
+     {
+      "title": "Knitting",
+      "text": "36 circular and 12 flat knitting machines.",
+      "image": "knitting-creel"
+     },
+     {
+      "title": "Dyeing",
+      "text": "Fabric dyeing, slitting and finishing.",
+      "image": "slitter"
+     },
+     {
+      "title": "Cutting",
+      "text": "Marker, spreading and cutting tables.",
+      "image": "cutting-2"
+     },
+     {
+      "title": "Print & embroidery",
+      "text": "Auto screen print and multi-head embroidery.",
+      "image": "print-table"
+     },
+     {
+      "title": "Sewing",
+      "text": "Japanese lines: Brother, Pegasus, Juki, Kansai.",
+      "image": "sewing-2"
+     },
+     {
+      "title": "Washing",
+      "text": "Garment wash, dye and dry process.",
+      "image": "washing-line"
+     },
+     {
+      "title": "Finishing & shipping",
+      "text": "Ironing, inspection, packing and FOB / CIF shipment.",
+      "image": "ironing"
+     }
+    ]
+   },
+   "products": {
+    "title": "Knitwear for men, women and kids",
+    "text": "Hoodies, sweatshirts, tees, polos and lounge sets, made from our own knitted and dyed fabric and finished with print, embroidery or wash.",
+    "buttonLabel": "View the product gallery"
+   },
+   "green": {
+    "title": "Certified fibre. Treated water. Safe floors.",
+    "text": "Organic, recycled and Better Cotton programmes, a biological effluent treatment plant, and audits from amfori BSCI, WRAP, SMETA and RSC.",
+    "buttonLabel": "Sustainability and compliance",
+    "video": "/video/yarn.mp4",
+    "poster": "/video/yarn-poster.jpg",
+    "badges": [
+     {
+      "value": "19",
+      "label": "Certifications and audits"
+     },
+     {
+      "value": "ETP",
+      "label": "Biological effluent treatment on site"
+     },
+     {
+      "value": "18+",
+      "label": "Minimum age, verified"
+     }
+    ]
+   },
+   "certifications": {
+    "title": "Certified and audited by",
+    "linkLabel": "See all certifications"
+   },
+   "clients": {
+    "title": "Brands we make for",
+    "text": "Sportswear, fashion and family labels across Europe and North America order their knitwear from our lines."
+   },
+   "leadership": {
+    "title": "Led by the people who built it",
+    "text": "Our directors run the business day to day. Buyers work directly with the marketing and merchandising team, from the first costing to the shipment.",
+    "linkLabel": "Board and management"
+   }
+  },
+  "about": {
+   "seoTitle": "About Us, Vision and Leadership",
+   "seoDescription": "Green Life Knit Composite Ltd.: a 100% export-oriented knit composite manufacturer in Ashulia, Dhaka since 2010. Our story, vision, quality mission, values and leadership.",
+   "hero": {
+    "title": "Honest garments since 2010",
+    "text": "A group of knit units on our own land in Ashulia, Dhaka, making garments for global brands since 2010.",
+    "image": "building-gate",
+    "imageAlt": "Green Life factory gate in Ashulia"
+   },
+   "story": {
+    "title": "Who we are",
+    "intro": "Green Life Knit Composite Ltd. is a 100% export-oriented garment manufacturer. We knit, dye, print, embroider, wash and sew in our own factories in Ashulia, Dhaka, and ship finished knitwear to brands in the USA, Europe and Canada.",
+    "paragraphs": [
+     "We make honest, well-made garments and fabric for the fashion and clothing industry. Working as a reliable supplier to global brands has let us find our own place in the export business, and we keep the same high standard of compliance in every concern of the group, however small. Buyers tell us that is one of the main reasons they stay.",
+     "Our range covers men, women and kids, in apparel and accessories, and follows the market season by season. Since day one we have promised on-time delivery at the quality agreed. All of our factories stand on land the company owns, with a combined capacity of 15 million garments a year."
+    ],
+    "image": "showroom",
+    "imageAlt": "Green Life sample showroom and meeting room",
+    "image2": "showroom-2",
+    "image2Alt": "Buyer meeting room with garment racks",
+    "exportTitle": "Exporting to"
+   },
+   "timeline": {
+    "title": "How the group grew",
+    "items": [
+     {
+      "year": "2010",
+      "title": "Knit composite unit opens",
+      "text": "An \"A\" type knit composite factory on our own land in Ashulia: five storeys, knitting, dyeing and garments."
+     },
+     {
+      "year": "2013",
+      "title": "Green Life Embroidery",
+      "text": "A complete embroidery unit for the group’s own orders, with 48-hour sampling."
+     },
+     {
+      "year": "2014",
+      "title": "Green Life Auto Print",
+      "text": "Six M&R automatic printing machines from the USA bring screen printing in-house."
+     },
+     {
+      "year": "2016",
+      "title": "Green Life Washing",
+      "text": "Garment washing and dyeing on Yilmak and Jiang machines: front-loading, acid, enzyme and 3D effects."
+     },
+     {
+      "year": "Today",
+      "title": "2,800 people, 15M garments",
+      "text": "Exporting to the USA, Europe and Canada with an annual turnover of USD 54 million."
+     }
+    ]
+   },
+   "vision": {
+    "title": "Our vision",
+    "quote": "To deliver the highest standards of quality products at the best price, to meet the needs of clients in a way that enriches their business, and to be the global export company admired for its people, products and trust.",
+    "points": [
+     "Derive, develop and deliver quality garments within the agreed timeline.",
+     "Be known for integrity, sustainability and responsibility to society and the planet.",
+     "Earn the respect of investors, clients, communities and our own people, for the goals we reach and for how we reach them."
+    ]
+   },
+   "mission": {
+    "title": "Quality mission",
+    "intro": "We are different in our approach, and we want that difference to show up as accuracy in every product. That is our quality mission:",
+    "points": [
+     "Understand each customer closely and meet demands exactly as the buyer specifies.",
+     "Grow our markets beyond the existing presence in the USA, Europe and Canada.",
+     "Offer solutions across every part of apparel and ready-made garments.",
+     "Do all of it with professionalism, planned merchandising, steady commitment and business ethics we do not bend."
+    ]
+   },
+   "strengths": {
+    "title": "Why buyers stay with us",
+    "image": "ironing",
+    "imageAlt": "Finishing and inspection in the ironing section",
+    "items": [
+     {
+      "title": "Experts at every stage",
+      "text": "Raw materials, design and packaging are sourced, selected and executed under experts with years in the trade. Our quality inspectors follow every mandatory norm, so international standards hold at every stage. Garments are checked for design, finishing, colour fastness and every other detail."
+     },
+     {
+      "title": "Inspection you can verify",
+      "text": "The technical team runs in-line and final inspection on world-renowned, state-of-the-art machines, and we can host third-party or buyer-nominated inspection to the customer’s specification. Each order gets its own quality manager and a team of quality controllers."
+     },
+     {
+      "title": "Everything under one roof",
+      "text": "Finish-line quality, competitive pricing and a delivery schedule that runs like clockwork. Customers get everything under one roof, customised as needed, delivered anywhere in the world."
+     }
+    ]
+   },
+   "values": {
+    "title": "What we value",
+    "text": "Our values and principles are the cornerstones of what we have built. We want to be ethical, socially responsible and a good citizen.",
+    "items": [
+     {
+      "title": "Integrity",
+      "text": "We are honest with others and with ourselves. We accept responsibility, speak up and stand by what we believe, in a place where reliability and openness come first."
+     },
+     {
+      "title": "Trust",
+      "text": "We comply fully with the letter and the spirit of the laws and rules that govern us. We value the relationships we have, the diversity of people and thought, and we weigh how our decisions affect those around us."
+     },
+     {
+      "title": "Ownership",
+      "text": "Goals need leadership and cooperation across every team: ownership of actions, duties, compliance and the continuing development of our people."
+     },
+     {
+      "title": "Leadership",
+      "text": "We put the interests of the company and its clients ahead of our own, and we help every employee give their best and grow their skills."
+     },
+     {
+      "title": "Entrepreneurship",
+      "text": "A professional approach, new practices and sound decisions. We understand the risks in our business and never take actions that put the company in danger."
+     },
+     {
+      "title": "Passion for excellence",
+      "text": "The competitive spirit of the market drives us. We have grown through individual excellence and we believe in teamwork to turn goals into results."
+     }
+    ]
+   },
+   "leadership": {
+    "boardTitle": "Board of directors",
+    "managementTitle": "Management"
+   }
+  },
+  "facilities": {
+   "seoTitle": "Facilities: Knitting, Dyeing, Printing, Embroidery, Washing",
+   "seoDescription": "Inside Green Life Knit Composite: 36 circular and 12 flat knitting machines, 12,000 kg/day dyeing, 30,000 pcs/day sewing, M&R auto print, embroidery, garment washing and a biological ETP.",
+   "hero": {
+    "title": "Inside our factories",
+    "text": "Knitting, dyeing, cutting, sewing, print, embroidery and washing, each with its own floor, its own team and its own machines.",
+    "image": "knitting-floor",
+    "imageAlt": "Knitting floor at Green Life"
+   },
+   "unitLabel": "Unit",
+   "machineryLabel": "Machinery list",
+   "machineColumns": {
+    "type": "Machine",
+    "model": "Model / brand",
+    "qty": "Qty",
+    "origin": "Origin"
+   },
+   "glance": {
+    "title": "Company at a glance",
+    "text": "Every factory stands on land the group owns. For audits and factory visits, contact the head office.",
+    "buttonLabel": "Download company profile",
+    "rows": [
+     {
+      "label": "Head office",
+      "value": "House 16, Road 19, Sector 4, Uttara, Dhaka 1230, Bangladesh"
+     },
+     {
+      "label": "Factory",
+      "value": "Tongabari, Ashulia, Savar, Dhaka, Bangladesh"
+     },
+     {
+      "label": "Exports",
+      "value": "USA, Europe, Canada"
+     },
+     {
+      "label": "Bank",
+      "value": "Al-Arafah Islami Bank Ltd."
+     },
+     {
+      "label": "Insurer",
+      "value": "Takaful Islami Insurance Ltd."
+     },
+     {
+      "label": "Terms of sale",
+      "value": "FOB / CIF, confirmed and irrevocable Letter of Credit, NFE"
+     }
+    ]
+   }
+  },
+  "productsPage": {
+   "seoTitle": "Knitwear Product Gallery: Men, Women, Boys and Girls",
+   "seoDescription": "Knit garments made by Green Life Knit Composite: hoodies, sweatshirts, T-shirts, polos and lounge sets for men, women, boys and girls.",
+   "hero": {
+    "title": "Knitwear we make",
+    "text": "Hoodies, sweatshirts, tees, polos and lounge sets for men, women and kids, made from fabric we knit and dye ourselves.",
+    "image": "tshirts-folded",
+    "imageAlt": "Folded knit T-shirts in several colours"
+   },
+   "allLabel": "All",
+   "moreLabel": "Show more",
+   "fabrics": {
+    "title": "Fabric from our own machines",
+    "text": "36 circular and 12 flat knitting machines turn out 12,000 kg of fabric a day, which is dyed and finished in the same compound before it reaches the cutting tables.",
+    "image": "fabric-white",
+    "items": [
+     "Single jersey",
+     "Pique",
+     "Rib",
+     "Interlock",
+     "Fleece",
+     "French terry",
+     "Slub and melange",
+     "Organic and recycled blends"
+    ]
+   }
+  },
+  "sustainability": {
+   "seoTitle": "Sustainability, Compliance and Certifications",
+   "seoDescription": "Green Life Knit Composite certifications and audits: amfori BSCI, WRAP, SMETA, RSC, CTPAT, OEKO-TEX, GOTS, GRS, OCS, RCS, Better Cotton, ZDHC Gateway, ISO 14001 and Higg Index. Our labour, safety and environment practices.",
+   "hero": {
+    "title": "Made responsibly, and audited",
+    "text": "Nineteen certifications and audits, a biological ETP on site and labour practices that follow the law of Bangladesh to the letter.",
+    "image": "cotton-ripe",
+    "imageAlt": "Ripe cotton field"
+   },
+   "pillars": {
+    "title": "Three things we hold ourselves to",
+    "items": [
+     {
+      "icon": "leaf",
+      "title": "Responsible fibre",
+      "text": "Organic (GOTS, OCS), recycled (GRS, RCS) and Better Cotton programmes, with certified material traced through to the finished garment.",
+      "image": "cotton-ripe"
+     },
+     {
+      "icon": "drop",
+      "title": "Clean water",
+      "text": "A biological effluent treatment plant handles water from dyeing and washing. Chemicals are managed to the ZDHC MRSL through Gateway.",
+      "image": "etp"
+     },
+     {
+      "icon": "users",
+      "title": "Safe, fair workplaces",
+      "text": "Audited by amfori BSCI, WRAP, SMETA and the RMG Sustainability Council. Wages, hours and age checks follow Bangladesh law.",
+      "image": "sewing-2"
+     }
+    ]
+   },
+   "certifications": {
+    "title": "Certifications and audits",
+    "text": "Certificates and audit reports are available to buyers on request. Contact the head office for current copies and scope."
+   },
+   "etp": {
+    "title": "Water goes back cleaner",
+    "lead": "Water from the dye house and the washing plant runs through our biological effluent treatment plant before discharge.",
+    "text": "We hold the licences local regulation requires and comply with every environmental rule that applies to us. The plant sits in a planted courtyard inside the factory compound.",
+    "image": "etp",
+    "imageAlt": "Biological effluent treatment plant"
+   },
+   "principles": {
+    "title": "Guiding principles and practices",
+    "text": "Our employees are our strongest asset. We keep every workplace safe, comfortable and productive, and we put the rules in writing.",
+    "items": [
+     {
+      "title": "Legal",
+      "text": "As a group of companies we keep every legal and statutory requirement of the People’s Republic of Bangladesh."
+     },
+     {
+      "title": "Employment",
+      "text": "Minimum wages, working hours, overtime and related terms follow the prevailing laws of Bangladesh."
+     },
+     {
+      "title": "Records",
+      "text": "Attendance, pay slips, leave and other records are kept for every worker, so both sides can see them."
+     },
+     {
+      "title": "Child labour",
+      "text": "Prohibited in all factories. No one under 18 is employed: birth certificates, a doctor’s age assessment and physical appearance are checked before any offer."
+     },
+     {
+      "title": "Forced labour",
+      "text": "Forced or bonded labour of any kind is strictly prohibited."
+     },
+     {
+      "title": "Equal opportunity",
+      "text": "Equal opportunity regardless of race, religion, creed, colour, sex, age or national origin. Pregnancy tests before hiring are prohibited."
+     },
+     {
+      "title": "Security",
+      "text": "Access control, physical, procedural and personnel security, with training for everyone. Unauthorised access to the premises is prevented."
+     },
+     {
+      "title": "Right of association",
+      "text": "Workers may form lawful associations."
+     },
+     {
+      "title": "Harassment and abuse",
+      "text": "Not tolerated anywhere in the factory and acted on immediately. Management takes every grievance seriously."
+     },
+     {
+      "title": "Incentives and promotion",
+      "text": "Existing employees get the first chance at career growth."
+     },
+     {
+      "title": "Environment quality",
+      "text": "We hold every licence local regulation requires and comply with all environmental rules."
+     }
+    ]
+   },
+   "welfare": {
+    "title": "Health, safety and welfare",
+    "items": [
+     "Full-time doctor and trained nurses with an on-site health centre",
+     "MOU with a private medical centre for emergency care",
+     "Good lighting, ventilation and pure drinking water",
+     "Clear exits, unblocked walkways and firefighting equipment within reach",
+     "Safety equipment for every job that needs it",
+     "Dining hall and adequate toilets for all workers"
+    ],
+    "image": "sewing",
+    "imageAlt": "Bright, well-lit sewing floor",
+    "image2": "knitting-floor",
+    "image2Alt": "Marked walkways and exit signs on the knitting floor"
+   }
+  },
+  "contact": {
+   "seoTitle": "Contact Us and Send an Inquiry",
+   "seoDescription": "Contact Green Life Knit Composite Ltd.: head office in Uttara, Dhaka and factory in Tongabari, Ashulia, Savar. Send a knitwear inquiry or request a sample.",
+   "hero": {
+    "title": "Let’s talk knitwear",
+    "text": "Send a tech pack, a reference sample or just a question. Our marketing and merchandising team will come back to you with options and a sampling plan.",
+    "image": "showroom-2",
+    "imageAlt": "Green Life buyer meeting room"
+   },
+   "directTitle": "Direct contacts",
+   "faxLabel": "fax",
+   "form": {
+    "title": "Send an inquiry",
+    "text": "Tell us what you need. Fields marked * are required.",
+    "name": "Your name *",
+    "company": "Company / brand *",
+    "email": "Email *",
+    "phone": "Phone",
+    "country": "Country",
+    "product": "Product",
+    "productPlaceholder": "Choose one",
+    "extraOptions": [
+     "Knit fabric only",
+     "Other"
+    ],
+    "quantity": "Order quantity (pcs per style)",
+    "quantityPlaceholder": "e.g. 5,000",
+    "message": "Message *",
+    "messagePlaceholder": "Fabric, GSM, prints, target price, delivery window...",
+    "submit": "Send inquiry",
+    "sending": "Sending...",
+    "success": "Thank you. Your inquiry has reached our merchandising team and we will reply by email.",
+    "mailto": "Your email app should open with the message ready to send.",
+    "error": "The inquiry could not be sent. Please try again, or email us directly."
+   },
+   "mapTitle": "Map of the Green Life factory in Ashulia",
+   "profileCard": {
+    "title": "Company profile 2026",
+    "text": "PDF, 22 pages"
+   }
+  }
+ },
+ "collections": {
+  "units": [
+   {
+    "id": "knitting",
+    "name": "Knit composite unit",
+    "title": "Knitting, dyeing & garments",
+    "summary": "Our main factory, opened in 2010: a self-owned five-storey complex where yarn becomes fabric and fabric becomes finished garments. Knitting, dyeing, cutting, sewing, ironing and packing all run under one roof.",
+    "photos": [
+     {
+      "name": "knitting-machine",
+      "alt": "Circular knitting machine with yarn creel"
+     },
+     {
+      "name": "knitting-creel",
+      "alt": "Yarn cones loaded on a circular knitting machine"
+     },
+     {
+      "name": "knitting-floor",
+      "alt": "Knitting floor with marked walkways"
+     }
+    ],
+    "facts": [
+     {
+      "label": "Legal status",
+      "value": "\"A\" type knit composite unit"
+     },
+     {
+      "label": "Established",
+      "value": "2010"
+     },
+     {
+      "label": "People",
+      "value": "2,800"
+     },
+     {
+      "label": "Building",
+      "value": "Self-owned 5-storey complex, 25,000 sq ft floor space"
+     },
+     {
+      "label": "Machines",
+      "value": "36 circular knitting + 12 flat knitting machines"
+     },
+     {
+      "label": "Knitting capacity",
+      "value": "12,000 kg / day"
+     },
+     {
+      "label": "Dyeing capacity",
+      "value": "12,000 kg / day"
+     },
+     {
+      "label": "Garments",
+      "value": "30,000 pcs / day"
+     },
+     {
+      "label": "Sampling",
+      "value": "400 pcs / day, 45-day sample lead time"
+     },
+     {
+      "label": "Production lead time",
+      "value": "90 days"
+     },
+     {
+      "label": "Turnover",
+      "value": "USD 36 million / year"
+     }
+    ],
+    "machines": []
+   },
+   {
+    "id": "dyeing",
+    "name": "Knit composite unit",
+    "title": "Dyeing & finishing",
+    "summary": "Knit fabric is dyed in high-temperature dyeing machines, then slit, opened and finished before it goes to cutting. All kinds of knit fabric dyeing are handled in-house.",
+    "photos": [
+     {
+      "name": "dyeing",
+      "alt": "Fabric dyeing machines"
+     },
+     {
+      "name": "slitter",
+      "alt": "Slitter machine opening lime green knit fabric"
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product range",
+      "value": "All kinds of knit fabric and knit fabric dyeing"
+     },
+     {
+      "label": "Capacity",
+      "value": "12,000 kg / day"
+     },
+     {
+      "label": "Process",
+      "value": "Dyeing, slitting and finishing"
+     }
+    ],
+    "machines": []
+   },
+   {
+    "id": "sewing",
+    "name": "Knit composite unit",
+    "title": "Cutting, sewing & finishing",
+    "summary": "Cutting tables, long sewing lines and a separate ironing and finishing hall. The sewing floor runs almost entirely on Japanese machines.",
+    "photos": [
+     {
+      "name": "sewing",
+      "alt": "Sewing lines on the garments floor"
+     },
+     {
+      "name": "cutting",
+      "alt": "Cutting section with spreading tables"
+     },
+     {
+      "name": "cutting-2",
+      "alt": "Fabric being laid on a cutting table"
+     },
+     {
+      "name": "sewing-2",
+      "alt": "Operators on a sewing line"
+     },
+     {
+      "name": "ironing",
+      "alt": "Ironing and finishing section"
+     }
+    ],
+    "facts": [
+     {
+      "label": "Capacity",
+      "value": "30,000 pcs / day"
+     },
+     {
+      "label": "Sampling",
+      "value": "400 pcs / day"
+     },
+     {
+      "label": "Inspection",
+      "value": "In-line and final, third-party or buyer-nominated on request"
+     },
+     {
+      "label": "Terms of sale",
+      "value": "FOB / CIF, confirmed and irrevocable L/C, NFE"
+     }
+    ],
+    "machines": [
+     {
+      "type": "Brother: auto & manual plain machine, bartack, button stitch, hole",
+      "model": "S-6200A-403, S-1110A-3, KE-430F-0, BE-438F",
+      "qty": "",
+      "origin": "Japan"
+     },
+     {
+      "type": "Pegasus: flat lock medium, small cylinder, overlock, flat bar, bartack",
+      "model": "W600 Plus, W200 Plus, MX series, W1500N, M/700",
+      "qty": "",
+      "origin": "Japan"
+     },
+     {
+      "type": "Kansai Special",
+      "model": "DFB-1404 PMD TS, 312D HW-20",
+      "qty": "",
+      "origin": "Japan"
+     },
+     {
+      "type": "Hashima: thread re-winding, needle detector",
+      "model": "HW-20C, HN 770-G",
+      "qty": "",
+      "origin": "Japan"
+     },
+     {
+      "type": "Nisho: iron, thread suction, spot removing, picoting",
+      "model": "NH-6162, NH-TS5600AM, NH-602AS, NK1302-4W",
+      "qty": "",
+      "origin": "Japan"
+     },
+     {
+      "type": "Naomoto: steam iron",
+      "model": "HSL-620",
+      "qty": "",
+      "origin": "Japan"
+     },
+     {
+      "type": "Kansai",
+      "model": "DFB-1404PSF",
+      "qty": "",
+      "origin": "Japan"
+     },
+     {
+      "type": "MAX: fusing machine",
+      "model": "450 CS",
+      "qty": "",
+      "origin": "Japan"
+     },
+     {
+      "type": "Yamada: pull test machine",
+      "model": "FB-30K",
+      "qty": "",
+      "origin": "Japan"
+     },
+     {
+      "type": "KM: cutting machine",
+      "model": "KS-AUV",
+      "qty": "",
+      "origin": "Japan"
+     },
+     {
+      "type": "Hikari: bartack",
+      "model": "HK-430 DH",
+      "qty": "",
+      "origin": "Taiwan"
+     },
+     {
+      "type": "Juki: overlock",
+      "model": "6700",
+      "qty": "",
+      "origin": "Japan"
+     },
+     {
+      "type": "Oshima: iron table",
+      "model": "OPB-77A",
+      "qty": "",
+      "origin": "Japan"
+     }
+    ]
+   },
+   {
+    "id": "printing",
+    "name": "Green Life Auto Print",
+    "title": "Automatic screen printing",
+    "summary": "Our print unit has run since 2014 with 270 people, serving every order in the group. Six automatic M&R carousels, with digital exposing and automatic screen rinsing.",
+    "photos": [
+     {
+      "name": "auto-print",
+      "alt": "M&R automatic carousel printing machine"
+     },
+     {
+      "name": "print-table",
+      "alt": "Printed panels on the print tables"
+     }
+    ],
+    "facts": [
+     {
+      "label": "Established",
+      "value": "2014"
+     },
+     {
+      "label": "People",
+      "value": "270"
+     },
+     {
+      "label": "Nature of business",
+      "value": "Complete auto print solution for the group"
+     }
+    ],
+    "machines": [
+     {
+      "type": "Auto printing machine",
+      "model": "M&R",
+      "qty": "06",
+      "origin": "USA"
+     },
+     {
+      "type": "Digital expose machine",
+      "model": "M&R",
+      "qty": "01",
+      "origin": "USA"
+     },
+     {
+      "type": "Auto rinse machine",
+      "model": "M&R",
+      "qty": "01",
+      "origin": "USA"
+     }
+    ]
+   },
+   {
+    "id": "embroidery",
+    "name": "Green Life Embroidery",
+    "title": "Embroidery",
+    "summary": "A complete embroidery unit since 2013. Special machines and trained operators turn samples around in 48 hours.",
+    "photos": [
+     {
+      "name": "embroidery",
+      "alt": "Multi-head embroidery machines in rows"
+     }
+    ],
+    "facts": [
+     {
+      "label": "Established",
+      "value": "2013"
+     },
+     {
+      "label": "People",
+      "value": "110"
+     },
+     {
+      "label": "Production capacity",
+      "value": "20,000 pcs / day"
+     },
+     {
+      "label": "Sampling",
+      "value": "10–15 pcs / day, 48-hour lead time"
+     },
+     {
+      "label": "Lead time",
+      "value": "60–90 days from order confirmation"
+     }
+    ],
+    "machines": [
+     {
+      "type": "BF multi-head embroidery",
+      "model": "BF-9 needle",
+      "qty": "15",
+      "origin": "China"
+     }
+    ]
+   },
+   {
+    "id": "washing",
+    "name": "Green Life Washing",
+    "title": "Garment washing & dyeing",
+    "summary": "Opened in 2016 for all kinds of garment washing and dyeing: front-loading washers and dryers from Turkey, belly and acid wash, deep dyeing, PP chambers and 3D machines.",
+    "photos": [
+     {
+      "name": "washing-machines",
+      "alt": "Yilmak front-loading washing machines"
+     },
+     {
+      "name": "washing-dryers",
+      "alt": "Front-loading dryers in the washing plant"
+     },
+     {
+      "name": "washing-line",
+      "alt": "Belly wash machines"
+     },
+     {
+      "name": "washing-hydro",
+      "alt": "Hydro extractors"
+     },
+     {
+      "name": "washing-sample",
+      "alt": "Sample washing room"
+     }
+    ],
+    "facts": [
+     {
+      "label": "Established",
+      "value": "2016"
+     },
+     {
+      "label": "People",
+      "value": "120"
+     },
+     {
+      "label": "Production capacity",
+      "value": "11,500 pcs / day"
+     },
+     {
+      "label": "Sampling",
+      "value": "100–150 pcs / day, 48-hour lead time"
+     },
+     {
+      "label": "Lead time",
+      "value": "60–90 days from order confirmation"
+     },
+     {
+      "label": "Turnover",
+      "value": "USD 18 million / year"
+     }
+    ],
+    "machines": [
+     {
+      "type": "Front loading washing",
+      "model": "Yilmak",
+      "qty": "05",
+      "origin": "Turkey"
+     },
+     {
+      "type": "Belly wash",
+      "model": "Jiang",
+      "qty": "04",
+      "origin": "China"
+     },
+     {
+      "type": "Acid wash",
+      "model": "Jiang",
+      "qty": "01",
+      "origin": "China"
+     },
+     {
+      "type": "Acid wash",
+      "model": "Team Star",
+      "qty": "01",
+      "origin": "Bangladesh"
+     },
+     {
+      "type": "Front loading dryer",
+      "model": "Yilmak",
+      "qty": "06",
+      "origin": "Turkey"
+     },
+     {
+      "type": "Hydro",
+      "model": "Jiang",
+      "qty": "03",
+      "origin": "China"
+     },
+     {
+      "type": "Deep dyeing",
+      "model": "Jiang",
+      "qty": "02",
+      "origin": "China"
+     },
+     {
+      "type": "Sample wash",
+      "model": "Yilmak",
+      "qty": "04",
+      "origin": "Turkey"
+     },
+     {
+      "type": "Sample dryer",
+      "model": "Yilmak",
+      "qty": "02",
+      "origin": "Turkey"
+     },
+     {
+      "type": "Sample hydro",
+      "model": "Jiang",
+      "qty": "01",
+      "origin": "China"
+     },
+     {
+      "type": "Conveyor oven (dry process)",
+      "model": "Jiang",
+      "qty": "01",
+      "origin": "China"
+     },
+     {
+      "type": "PP chamber",
+      "model": "Jiang",
+      "qty": "03",
+      "origin": "China"
+     },
+     {
+      "type": "3D machine",
+      "model": "Jiang",
+      "qty": "03",
+      "origin": "China"
+     }
+    ]
+   },
+   {
+    "id": "etp",
+    "name": "Environment",
+    "title": "Biological effluent treatment",
+    "summary": "Water from dyeing and washing goes through our biological effluent treatment plant before it leaves the site. The ETP sits in a landscaped courtyard inside the factory compound.",
+    "photos": [
+     {
+      "name": "etp",
+      "alt": "Biological effluent treatment plant in the factory courtyard"
+     }
+    ],
+    "facts": [
+     {
+      "label": "Type",
+      "value": "Biological ETP"
+     },
+     {
+      "label": "Licensing",
+      "value": "As mandated by local environmental regulation"
+     }
+    ],
+    "machines": []
+   }
+  ],
+  "productCats": [
+   {
+    "id": "men",
+    "label": "Men",
+    "singular": "Menswear",
+    "text": "Hoodies, zip jackets, sweatshirts, polos and printed tees in fleece, French terry, pique and jersey.",
+    "cover": "products/men-002",
+    "hover": "products/men-049"
+   },
+   {
+    "id": "women",
+    "label": "Women",
+    "singular": "Womenswear",
+    "text": "Tees, tops, sweatshirts and lounge sets: printed, embroidered, washed or dyed to order.",
+    "cover": "products/women-002",
+    "hover": "products/women-013"
+   },
+   {
+    "id": "boys",
+    "label": "Boys",
+    "singular": "Boys",
+    "text": "Graphic tees, hoodies, sweat sets and polos for kids and teens.",
+    "cover": "products/boys-013",
+    "hover": "products/boys-018"
+   },
+   {
+    "id": "girls",
+    "label": "Girls",
+    "singular": "Girls",
+    "text": "Printed tees, sweatshirts, shorts and co-ord sets for girls.",
+    "cover": "products/girls-004",
+    "hover": "products/girls-019"
+   }
+  ],
+  "products": [
+   {
+    "img": "products/men-001",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-002",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-003",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-004",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-005",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-006",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-007",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-008",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-009",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-010",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-011",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-012",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-013",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-014",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-015",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-016",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-017",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-018",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-019",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-020",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-021",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-022",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-023",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-024",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-025",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-026",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-027",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-028",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-029",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-030",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-031",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-032",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-033",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-034",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-035",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-036",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-037",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-038",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-039",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-040",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-041",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-042",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-043",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-044",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-045",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-046",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-047",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-048",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-049",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-050",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-051",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-052",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-053",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-054",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-055",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-056",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-057",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-058",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-059",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/men-060",
+    "cat": "men",
+    "title": ""
+   },
+   {
+    "img": "products/women-001",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-002",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-003",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-004",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-005",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-006",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-007",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-008",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-009",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-010",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-011",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-012",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-013",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-014",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-015",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-016",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-017",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-018",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-019",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-020",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-021",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-022",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-023",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-024",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-025",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-026",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-027",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-028",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-029",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-030",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-031",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-032",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-033",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-034",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-035",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-036",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-037",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-038",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-039",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-040",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-041",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-042",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-043",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-044",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-045",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-046",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-047",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-048",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-049",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-050",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-051",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-052",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-053",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-054",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-055",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-056",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-057",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-058",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-059",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-060",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-061",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-062",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-063",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-064",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-065",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-066",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-067",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-068",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-069",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-070",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-071",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-072",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-073",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-074",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-075",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-076",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-077",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-078",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-079",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-080",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-081",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-082",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-083",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-084",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-085",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-086",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-087",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-088",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-089",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-090",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-091",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-092",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/women-093",
+    "cat": "women",
+    "title": ""
+   },
+   {
+    "img": "products/boys-001",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-002",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-003",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-004",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-005",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-006",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-007",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-008",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-009",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-010",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-011",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-012",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-013",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-014",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-015",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-016",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-017",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-018",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-019",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-020",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-021",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-022",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-023",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-024",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-025",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-026",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-027",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-028",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/boys-029",
+    "cat": "boys",
+    "title": ""
+   },
+   {
+    "img": "products/girls-001",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-002",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-003",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-004",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-005",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-006",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-007",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-008",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-009",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-010",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-011",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-012",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-013",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-014",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-015",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-016",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-017",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-018",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-019",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-020",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-021",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-022",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-023",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-024",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-025",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-026",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-027",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-028",
+    "cat": "girls",
+    "title": ""
+   },
+   {
+    "img": "products/girls-029",
+    "cat": "girls",
+    "title": ""
+   }
+  ],
+  "certifications": [
+   {
+    "logo": "certs/rsc",
+    "name": "RMG Sustainability Council"
+   },
+   {
+    "logo": "certs/amfori",
+    "name": "amfori"
+   },
+   {
+    "logo": "certs/bsci",
+    "name": "amfori BSCI"
+   },
+   {
+    "logo": "certs/smeta",
+    "name": "Sedex SMETA"
+   },
+   {
+    "logo": "certs/wrap",
+    "name": "WRAP"
+   },
+   {
+    "logo": "certs/ctpat",
+    "name": "CTPAT"
+   },
+   {
+    "logo": "certs/oeko-100",
+    "name": "OEKO-TEX Standard 100"
+   },
+   {
+    "logo": "certs/oeko-step",
+    "name": "OEKO-TEX STeP"
+   },
+   {
+    "logo": "certs/gots",
+    "name": "Global Organic Textile Standard"
+   },
+   {
+    "logo": "certs/ocs-100",
+    "name": "Organic Content Standard 100"
+   },
+   {
+    "logo": "certs/ocs-blended",
+    "name": "Organic Content Standard Blended"
+   },
+   {
+    "logo": "certs/grs",
+    "name": "Global Recycled Standard"
+   },
+   {
+    "logo": "certs/rcs-100",
+    "name": "Recycled Claim Standard 100"
+   },
+   {
+    "logo": "certs/rcs-blended",
+    "name": "Recycled Claim Standard Blended"
+   },
+   {
+    "logo": "certs/bci",
+    "name": "Better Cotton Initiative"
+   },
+   {
+    "logo": "certs/better-cotton",
+    "name": "Better Cotton"
+   },
+   {
+    "logo": "certs/gateway",
+    "name": "ZDHC Gateway"
+   },
+   {
+    "logo": "certs/iso",
+    "name": "ISO 14001:2015"
+   },
+   {
+    "logo": "certs/higg",
+    "name": "Higg Index"
+   }
+  ],
+  "clients": [
+   {
+    "logo": "clients/client-1",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-2",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-3",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-4",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-5",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-6",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-7",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-8",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-9",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-10",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-11",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-12",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-13",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-14",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-15",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-16",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-17",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-18",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-19",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-20",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-21",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-22",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-23",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-24",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-25",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-26",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-27",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-28",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-29",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-30",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-31",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-32",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-33",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-34",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-35",
+    "name": ""
+   },
+   {
+    "logo": "clients/client-36",
+    "name": ""
+   }
+  ],
+  "people": [
+   {
+    "name": "Abu Faisal Mosabber",
+    "role": "Managing Director",
+    "group": "board",
+    "img": "people/abu-faisal-mosabber",
+    "email": "saimon@greenlifebd.com",
+    "phone": ""
+   },
+   {
+    "name": "Brigadier General Murad Zaman (retd)",
+    "role": "Deputy Managing Director",
+    "group": "board",
+    "img": "people/murad-zaman",
+    "email": "",
+    "phone": ""
+   },
+   {
+    "name": "M A Al Hossain",
+    "role": "Director",
+    "group": "board",
+    "img": "people/ma-al-hossain",
+    "email": "dolon@greenlifebd.com",
+    "phone": ""
+   },
+   {
+    "name": "Mahmud Fahmid Husain",
+    "role": "Director",
+    "group": "board",
+    "img": "people/mahmud-fahmid-husain",
+    "email": "fahmid.husain@greenlifebd.com",
+    "phone": ""
+   },
+   {
+    "name": "Asaduzzaman",
+    "role": "Executive Director, Marketing & Merchandising",
+    "group": "management",
+    "img": "",
+    "email": "",
+    "phone": "+88 01810-020208"
+   },
+   {
+    "name": "R.U.M Shaikat",
+    "role": "General Manager, Green Life Washing",
+    "group": "management",
+    "img": "",
+    "email": "shaikat@greenlifebd.com",
+    "phone": "+88 01713-047982"
+   }
+  ]
+ }
+}

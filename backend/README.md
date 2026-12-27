@@ -1,23 +1,40 @@
-# Backend (Laravel) — planned
+# Green Life admin panel and API
 
-The site is front end only for now (static Nuxt, deployed to Cloudflare). When the design is approved,
-a Laravel API will make the content editable. PHP and Composer are not installed on this machine yet,
-so this folder only holds the plan.
+Laravel 13 + Filament 5. The admin panel at `/admin` manages everything the website shows. The website
+(`../frontend`, Nuxt on Cloudflare) reads it from `GET /api/content` and sends its inquiry form to `POST /api/inquiries`.
 
-## Planned API
+## What the admin manages
 
-| Method | Path | Replaces in the front end |
-| --- | --- | --- |
-| `POST` | `/api/inquiries` | `mailto:` hand-off in `frontend/app/pages/contact.vue` |
-| `GET` | `/api/company` | `company`, `stats` in `frontend/app/data/site.ts` |
-| `GET` | `/api/units` | `units` (facts, photos, machinery lists) |
-| `GET` | `/api/products?type=` | `products`, `productCats` |
-| `GET` | `/api/certifications` | `certifications` |
-| `GET` | `/api/clients` | `clients` |
-| `GET` | `/api/people` | `directors`, `management` |
+| Menu | What it changes on the website |
+|---|---|
+| Inquiries > Buyer inquiries | Messages from the Contact page form: status (New, Replied, Closed) and internal notes. Each one is also emailed. |
+| Website content > Products | The product gallery. "Upload many photos" adds up to 60 at once into one category; drag to reorder; bulk move, show, hide, delete. |
+| Website content > Product categories | Men, Women, Boys, Girls: tab names, descriptions, the two photos on the home page cards. |
+| Website content > Factory units | Facilities page: title, summary, photos with captions, facts table, machinery list. Also the footer list. |
+| Website content > Certifications / Clients | Logos in the home page strips and the Sustainability page. |
+| Website content > People | Board of directors (portrait, designation, email) and management contacts (phone or email). |
+| Pages & settings > Pages & site settings | Company info, logo and its text, favicon, phones, emails, offices, map, profile PDF, main menu, key numbers, header, footer, inquiry band, search-engine texts, small labels, 404 page, and every heading, paragraph, button, photo and video of each page. |
+| Pages & settings > Staff accounts | Who can sign in. Each person can change their own password under the avatar menu. |
 
-Admin panel (Filament or similar) for editing the above, uploading photos and reading inquiries.
-Inquiries: store in MySQL, email the merchandising team, rate-limit and add a honeypot field.
+## API
 
-All content currently lives in `frontend/app/data/site.ts`, shaped the way the API should return it,
-so the switch is: fetch in the page with `useFetch`, keep the same templates.
+| | |
+|---|---|
+| `GET /api/content` | All website content in the shape of `frontend/app/data/site.ts` and `pages.ts`. Cached until anything is saved. |
+| `POST /api/inquiries` | `name, company, email, phone, country, product, quantity, message` -> `201 {"reference": "GL-…"}`. 6 per 10 minutes per IP; the hidden `website` field must stay empty. |
+
+Allowed browser origins come from `CORS_ORIGINS` in `.env`.
+
+## Code map
+
+- `app/Support/Content.php` builds the API payload; `Assets.php` converts file paths (see the class comment);
+  `Sections.php` lists the page sections; `Fields.php` says which keys are photos, videos or PDFs.
+- `app/Filament/Support/SectionSchema.php` builds each page section's form from the shape of its content, so a new
+  field added to `frontend/app/data/pages.ts` gets an input after `npm run export-content` and a re-seed.
+- `database/seeders/ContentSeeder.php` loads `content.json` (replaces content; inquiries and staff accounts stay).
+- `app/Http/Controllers/InstallController.php` is the one-time setup link for hosting without a terminal.
+
+## Run and test
+
+See the project README. `php artisan test` runs 17 tests (API shape and caching, inquiries incl. bots and rate
+limit, every admin page, the setup link, file path mapping).

@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { gsap } from 'gsap'
-import { processSteps } from '~/data/site'
+import { home } from '~/data/pages'
 
-const imgs = ['yarn-rolls', 'knitting-creel', 'slitter', 'cutting-2', 'print-table', 'sewing-2', 'washing-line', 'ironing']
+const p = home.process
 const section = ref<HTMLElement>()
 const track = ref<HTMLElement>()
 const bar = ref<HTMLElement>()
@@ -42,19 +42,19 @@ onBeforeUnmount(() => mm?.revert())
 <template>
   <section ref="section" class="relative overflow-hidden bg-paper py-20 lg:flex lg:h-screen lg:flex-col lg:justify-center lg:py-0">
     <div class="wrap flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-      <h2 v-split class="display h-section max-w-2xl">From yarn cone to export carton</h2>
-      <p v-reveal class="max-w-md text-[16px]">Eight steps, one compound. Keeping every process in-house is how we hold quality and lead times without waiting on outside mills.</p>
+      <h2 v-split class="display h-section max-w-2xl">{{ p.title }}</h2>
+      <p v-reveal class="max-w-md text-[16px]">{{ p.text }}</p>
     </div>
 
     <div class="mt-12 lg:mt-14">
       <div ref="track" class="flex gap-5 overflow-x-auto px-5 pb-4 [scrollbar-width:none] sm:px-8 lg:w-max lg:overflow-visible lg:pr-16 lg:pl-[max(2rem,calc((100vw-var(--container-site))/2+2rem))]">
         <article
-          v-for="(s, i) in processSteps"
-          :key="s.title"
+          v-for="(s, i) in p.steps"
+          :key="i"
           class="group w-[78vw] shrink-0 sm:w-[360px] lg:w-[380px]"
         >
           <div class="relative aspect-[4/3] overflow-hidden rounded-2xl bg-coal">
-            <div class="ps-img h-full w-full transition-transform duration-700 group-hover:scale-105"><Pic :name="imgs[i]!" :alt="s.title" sizes="400px" /></div>
+            <div class="ps-img h-full w-full transition-transform duration-700 group-hover:scale-105"><Pic :name="s.image" :alt="s.title" sizes="400px" /></div>
             <span class="absolute top-4 left-4 grid size-11 place-items-center rounded-full bg-white/90 font-head text-[15px] font-bold text-ink backdrop-blur">{{ i + 1 }}</span>
           </div>
           <h3 class="mt-5 font-head text-[22px] font-semibold">{{ s.title }}</h3>

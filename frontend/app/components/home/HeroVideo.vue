@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { gsap } from 'gsap'
 import { company, stats } from '~/data/site'
+import { home, labels } from '~/data/pages'
 
 const root = ref<HTMLElement>()
 const video = ref<HTMLVideoElement>()
@@ -35,7 +36,10 @@ onMounted(() => {
 })
 onBeforeUnmount(() => ctx?.revert())
 
-const headline = [['Knit', 'to', 'finish,'], ['under', 'one', 'roof.']]
+const hero = home.hero
+// each line splits into words so they can rise one by one; the highlight word is drawn in lime
+const headline = computed(() => [hero.line1, hero.line2].filter(Boolean).map((l) => l.split(/\s+/).filter(Boolean)))
+const isHighlight = (w: string) => !!hero.highlight && w.replace(/[^\p{L}\p{N}]/gu, '').toLowerCase() === hero.highlight.replace(/[^\p{L}\p{N}]/gu, '').toLowerCase()
 </script>
 
 <template>
@@ -49,10 +53,10 @@ const headline = [['Knit', 'to', 'finish,'], ['under', 'one', 'roof.']]
         loop
         playsinline
         preload="auto"
-        poster="/video/hero-poster.jpg"
+        :poster="hero.poster || undefined"
         aria-hidden="true"
       >
-        <source src="/video/hero.mp4" type="video/mp4">
+        <source v-if="hero.video" :src="hero.video" type="video/mp4">
       </video>
     </div>
     <div class="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/45 to-ink/55" />
@@ -62,21 +66,19 @@ const headline = [['Knit', 'to', 'finish,'], ['under', 'one', 'roof.']]
     <div class="hv-copy wrap flex flex-1 flex-col justify-end pt-40 pb-12">
       <h1 class="display text-[52px] !leading-[0.95] text-white sm:text-[84px] lg:text-[96px] xl:text-[104px]">
         <span v-for="(line, li) in headline" :key="li" class="block overflow-hidden pb-[0.06em]">
-          <span v-for="w in line" :key="w" class="hv-word mr-[0.22em] inline-block" :class="w === 'roof.' ? 'text-lime' : ''">{{ w }}</span>
+          <span v-for="(w, wi) in line" :key="wi" class="hv-word mr-[0.22em] inline-block" :class="isHighlight(w) ? 'text-lime' : ''">{{ w }}</span>
         </span>
       </h1>
-      <p class="hv-fade lead mt-7 max-w-xl text-white/80">
-        Knitting, dyeing, printing, embroidery, washing and sewing in our own factories in Ashulia, Dhaka. Knitwear for brands in the USA, Europe and Canada.
-      </p>
+      <p class="hv-fade lead mt-7 max-w-xl text-white/80">{{ hero.text }}</p>
       <div class="hv-fade mt-9 flex flex-wrap items-center gap-3">
-        <NuxtLink to="/facilities" class="btn-lime">See our facilities <AppIcon name="arrow" :size="18" /></NuxtLink>
-        <a :href="company.profilePdf" target="_blank" rel="noopener" class="btn-line"><AppIcon name="download" :size="17" /> Company profile</a>
+        <NuxtLink :to="hero.buttonLink" class="btn-lime">{{ hero.buttonLabel }} <AppIcon name="arrow" :size="18" /></NuxtLink>
+        <a :href="company.profilePdf" target="_blank" rel="noopener" class="btn-line"><AppIcon name="download" :size="17" /> {{ hero.profileLabel }}</a>
       </div>
     </div>
 
     <div class="wrap relative pb-8">
       <div class="grid grid-cols-2 border-t border-white/15 lg:grid-cols-[repeat(4,1fr)_auto]">
-        <div v-for="(s, i) in stats" :key="s.label" class="hv-stat border-white/15 py-6 pr-4" :class="i % 2 ? 'pl-5 border-l' : i ? 'lg:pl-5 lg:border-l' : ''">
+        <div v-for="(s, i) in stats" :key="i" class="hv-stat border-white/15 py-6 pr-4" :class="i % 2 ? 'pl-5 border-l' : i ? 'lg:pl-5 lg:border-l' : ''">
           <p v-count class="font-head text-[34px] font-bold leading-none text-white sm:text-[42px]" style="font-stretch: 112%">{{ s.value }}</p>
           <p class="mt-2 text-[13.5px] text-white/60">{{ s.label }}</p>
         </div>
@@ -84,7 +86,7 @@ const headline = [['Knit', 'to', 'finish,'], ['under', 'one', 'roof.']]
           <button
             type="button"
             class="grid size-12 place-items-center rounded-full border border-white/30 text-white transition hover:border-lime hover:text-lime"
-            :aria-label="playing ? 'Pause background video' : 'Play background video'"
+            :aria-label="playing ? labels.pauseVideo : labels.playVideo"
             @click="toggle"
           >
             <AppIcon :name="playing ? 'pause' : 'play'" :size="18" />

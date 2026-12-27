@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { company, nav } from '~/data/site'
+import { header, labels } from '~/data/pages'
 
 const route = useRoute()
 const open = ref(false)
@@ -36,12 +37,12 @@ const isActive = (to: string) => (to === '/' ? route.path === '/' : route.path.s
     <div class="hidden overflow-hidden border-b border-white/10 transition-all duration-500 lg:block" :class="solid ? 'max-h-0 border-transparent opacity-0' : 'max-h-12 opacity-100'">
       <div class="wrap flex h-10 items-center justify-between text-[13px] text-white/75">
         <div class="flex items-center gap-6">
-          <a :href="`tel:${company.phoneHref}`" class="flex items-center gap-2 transition hover:text-lime"><AppIcon name="phone" :size="15" />{{ company.phone }}</a>
+          <a :href="telHref(company.phone)" class="flex items-center gap-2 transition hover:text-lime"><AppIcon name="phone" :size="15" />{{ company.phone }}</a>
           <a :href="`mailto:${company.email}`" class="flex items-center gap-2 transition hover:text-lime"><AppIcon name="mail" :size="15" />{{ company.email }}</a>
         </div>
         <div class="flex items-center gap-6">
-          <span class="flex items-center gap-2"><AppIcon name="pin" :size="15" />Ashulia, Savar, Dhaka</span>
-          <a :href="company.profilePdf" target="_blank" rel="noopener" class="flex items-center gap-2 font-medium text-lime transition hover:text-white"><AppIcon name="download" :size="15" />Company profile</a>
+          <span class="flex items-center gap-2"><AppIcon name="pin" :size="15" />{{ company.location }}</span>
+          <a :href="company.profilePdf" target="_blank" rel="noopener" class="flex items-center gap-2 font-medium text-lime transition hover:text-white"><AppIcon name="download" :size="15" />{{ header.profileLabel }}</a>
         </div>
       </div>
     </div>
@@ -66,13 +67,13 @@ const isActive = (to: string) => (to === '/' ? route.path === '/' : route.path.s
       </nav>
 
       <div class="flex items-center gap-3">
-        <NuxtLink to="/contact#inquiry" class="btn-lime hidden !px-5 !py-2.5 text-[14px] sm:inline-flex">Send an inquiry</NuxtLink>
+        <NuxtLink :to="header.inquiryLink" class="btn-lime hidden !px-5 !py-2.5 text-[14px] sm:inline-flex">{{ header.inquiryLabel }}</NuxtLink>
         <button
           type="button"
           class="grid size-11 place-items-center rounded-full border border-white/25 text-white transition hover:border-lime hover:text-lime lg:hidden"
           :aria-expanded="open"
           aria-controls="mobile-menu"
-          :aria-label="open ? 'Close menu' : 'Open menu'"
+          :aria-label="open ? labels.closeMenu : labels.openMenu"
           @click="open = !open"
         >
           <AppIcon :name="open ? 'close' : 'menu'" :size="22" />
@@ -97,10 +98,10 @@ const isActive = (to: string) => (to === '/' ? route.path === '/' : route.path.s
             <AppIcon name="arrow" :size="22" class="text-white/40" />
           </NuxtLink>
           <div class="menu-link mt-8 space-y-3 text-[15px] text-white/70" :style="{ '--i': nav.length }">
-            <a :href="`tel:${company.phoneHref}`" class="flex items-center gap-3"><AppIcon name="phone" :size="18" />{{ company.phone }}</a>
+            <a :href="telHref(company.phone)" class="flex items-center gap-3"><AppIcon name="phone" :size="18" />{{ company.phone }}</a>
             <a :href="`mailto:${company.email}`" class="flex items-center gap-3"><AppIcon name="mail" :size="18" />{{ company.email }}</a>
           </div>
-          <NuxtLink to="/contact#inquiry" class="btn-lime menu-link mt-8 self-start" :style="{ '--i': nav.length + 1 }">Send an inquiry</NuxtLink>
+          <NuxtLink :to="header.inquiryLink" class="btn-lime menu-link mt-8 self-start" :style="{ '--i': nav.length + 1 }">{{ header.inquiryLabel }}</NuxtLink>
         </nav>
       </div>
     </Transition>

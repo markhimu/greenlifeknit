@@ -1,17 +1,21 @@
-// Cloudflare Workers deploy for the static Nuxt site in frontend/.
-// Workers Builds runs `npx wrangler deploy` at the repo root: wrangler runs the
-// build below first, then uploads frontend/.output/public as static assets.
-// (Cloudflare Pages works too: root directory "frontend", build command
-// "npm run generate", output directory ".output/public". See README.md.)
+// Cloudflare Workers deploy for the server-rendered Nuxt site in frontend/.
+// Workers Builds runs `npx wrangler deploy` at the repo root: wrangler runs the build below first, then uploads
+// the Worker (frontend/.output/server) and the static files (frontend/.output/public: images, video, JS, CSS).
+// Pages are rendered by the Worker on every request from the admin panel's content (NUXT_PUBLIC_API_BASE).
 {
   "name": "greenlife-knittex",
+  "main": "./frontend/.output/server/index.mjs",
   "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
   "build": {
-    "command": "npm ci --prefix frontend && npm run generate --prefix frontend"
+    "command": "npm ci --prefix frontend && npm run build --prefix frontend"
   },
   "assets": {
     "directory": "./frontend/.output/public",
-    "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
-  }
+    "binding": "ASSETS"
+  },
+  // NUXT_PUBLIC_API_BASE is set in the Cloudflare dashboard (Worker > Settings > Variables and secrets);
+  // keep_vars stops each deploy from removing it.
+  "keep_vars": true,
+  "observability": { "enabled": true }
 }

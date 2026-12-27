@@ -1,5 +1,10 @@
 <script setup lang="ts">
-defineProps<{ title: string; text?: string; img: string; alt: string; crumb: string }>()
+import { nav } from '~/data/site'
+import { labels } from '~/data/pages'
+const props = defineProps<{ title: string; text?: string; img: string; alt: string; crumb?: string }>()
+// breadcrumb label: the page's name in the main menu
+const route = useRoute()
+const here = computed(() => props.crumb || nav.find((n) => n.to === route.path)?.label || props.title)
 </script>
 
 <template>
@@ -12,9 +17,9 @@ defineProps<{ title: string; text?: string; img: string; alt: string; crumb: str
 
     <div class="wrap">
       <nav aria-label="Breadcrumb" class="hero-fade mb-6 flex items-center gap-2 text-[14px] text-white/60">
-        <NuxtLink to="/" class="transition hover:text-lime">Home</NuxtLink>
+        <NuxtLink to="/" class="transition hover:text-lime">{{ labels.breadcrumbHome }}</NuxtLink>
         <span class="h-px w-5 bg-white/40" />
-        <span class="text-white">{{ crumb }}</span>
+        <span class="text-white">{{ here }}</span>
       </nav>
       <h1 v-split="'now'" class="display max-w-4xl text-[40px] !leading-[1.02] text-white sm:text-[60px] lg:text-[76px]">{{ title }}</h1>
       <p v-if="text" class="hero-fade lead mt-6 max-w-2xl text-white/75" style="animation-delay: .45s">{{ text }}</p>

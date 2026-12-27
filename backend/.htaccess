@@ -1,0 +1,6 @@
+# Used when the (sub)domain points at this folder instead of its /public folder.
+# If you can point the domain to /public, this file is not used.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

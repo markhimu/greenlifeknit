@@ -1,37 +1,40 @@
-// All site copy and facts in one place. Sources:
-//  - "Update Company Profile (GLKCL) 2026.pdf" (client folder): about text, vision, values, units, capacities, machinery, people
-//  - greenlifeknittex.com (current site): product photos, client logos, tagline "One Stop Knit Solution"
-// Anything marked CONFIRM differs between the two sources. See README.md.
+// Company facts and the website's lists (products, factory units, certifications, clients, people).
+// These are the bundled defaults: when the admin panel's API is set (NUXT_PUBLIC_API_BASE) its content replaces
+// them on every page request (see utils/cms.ts). Page copy lives in data/pages.ts.
+// Sources: "Update Company Profile (GLKCL) 2026.pdf" (about text, units, capacities, machinery, people),
+// the client's product and portrait photos, and greenlifeknittex.com (client logos, tagline).
 
 export const company = {
   name: 'Green Life Knit Composite Ltd.',
   short: 'Green Life',
   tagline: 'One Stop Knit Solution',
+  logo: '/images/logo.png',
+  favicon: '/favicon.png',
+  logoLine1: 'Green Life Knit',
+  logoLine2: 'Composite Ltd.',
   founded: 2010,
   web: 'greenlifeknittex.com',
-  email: 'info@greenlifebd.com', // CONFIRM: current site uses info@greenlifeknittex.com
+  email: 'info@greenlifebd.com',
   phone: '+88 09612-451500',
-  phoneHref: '+8809612451500',
+  location: 'Ashulia, Savar, Dhaka',
   profilePdf: '/downloads/green-life-company-profile-2026.pdf',
-  headOffice: {
-    title: 'Head office',
-    lines: ['House 16, Road 19, Sector 4', 'Uttara, Dhaka 1230, Bangladesh'],
-    phone: '+88 09612-451500',
-    phoneHref: '+8809612451500',
-    email: 'info@greenlifebd.com',
-  },
-  factory: {
-    title: 'Factory',
-    lines: ['Tongabari, Ashulia', 'Savar, Dhaka, Bangladesh'], // CONFIRM: current site says Kathgora Bazar, Ashulia
-    phone: '+88 09612-990088',
-    phoneHref: '+8809612990088',
-    fax: '+88 02 7913989',
-    email: 'info@greenlifebd.com',
-  },
+  offices: [
+    {
+      title: 'Head office',
+      lines: ['House 16, Road 19, Sector 4', 'Uttara, Dhaka 1230, Bangladesh'],
+      phone: '+88 09612-451500',
+      fax: '',
+      email: 'info@greenlifebd.com',
+    },
+    {
+      title: 'Factory',
+      lines: ['Tongabari, Ashulia', 'Savar, Dhaka, Bangladesh'],
+      phone: '+88 09612-990088',
+      fax: '+88 02 7913989',
+      email: 'info@greenlifebd.com',
+    },
+  ],
   mapQuery: 'Tongabari, Ashulia, Savar, Dhaka',
-  bank: 'Al-Arafah Islami Bank Ltd.',
-  insurer: 'Takaful Islami Insurance Ltd.',
-  terms: 'FOB / CIF, confirmed and irrevocable Letter of Credit, NFE',
   markets: ['USA', 'Europe', 'Canada'],
 }
 
@@ -52,86 +55,14 @@ export const stats = [
   { value: '$54M', label: 'Annual turnover (USD)' },
 ]
 
-export const about = {
-  intro:
-    'Green Life Knit Composite Ltd. is a 100% export-oriented garment manufacturer. We knit, dye, print, embroider, wash and sew in our own factories in Ashulia, Dhaka, and ship finished knitwear to brands in the USA, Europe and Canada.',
-  body: [
-    'We make honest, well-made garments and fabric for the fashion and clothing industry. Working as a reliable supplier to global brands has let us find our own place in the export business, and we keep the same high standard of compliance in every concern of the group, however small. Buyers tell us that is one of the main reasons they stay.',
-    'Our range covers men, women and kids, in apparel and accessories, and follows the market season by season. Since day one we have promised on-time delivery at the quality agreed. All of our factories stand on land the company owns, with a combined capacity of 15 million garments a year.',
-  ],
-  vision:
-    'To deliver the highest standards of quality products at the best price, to meet the needs of clients in a way that enriches their business, and to be the global export company admired for its people, products and trust.',
-  visionPoints: [
-    'Derive, develop and deliver quality garments within the agreed timeline.',
-    'Be known for integrity, sustainability and responsibility to society and the planet.',
-    'Earn the respect of investors, clients, communities and our own people, for the goals we reach and for how we reach them.',
-  ],
-  missionIntro:
-    'We are different in our approach, and we want that difference to show up as accuracy in every product. That is our quality mission:',
-  mission: [
-    'Understand each customer closely and meet demands exactly as the buyer specifies.',
-    'Grow our markets beyond the existing presence in the USA, Europe and Canada.',
-    'Offer solutions across every part of apparel and ready-made garments.',
-    'Do all of it with professionalism, planned merchandising, steady commitment and business ethics we do not bend.',
-  ],
-  strengths: [
-    'Raw materials, design and packaging are sourced, selected and executed under experts with years in the trade. Our quality inspectors follow every mandatory norm, so international standards hold at every stage. Garments are checked for design, finishing, colour fastness and every other detail.',
-    'The technical team runs in-line and final inspection on world-renowned, state-of-the-art machines, and we can host third-party or buyer-nominated inspection to the customer\u2019s specification. Each order gets its own quality manager and a team of quality controllers.',
-    'Finish-line quality, competitive pricing and a delivery schedule that runs like clockwork. Customers get everything under one roof, customised as needed, delivered anywhere in the world.',
-  ],
-}
-
-export const values = [
-  { title: 'Integrity', text: 'We are honest with others and with ourselves. We accept responsibility, speak up and stand by what we believe, in a place where reliability and openness come first.' },
-  { title: 'Trust', text: 'We comply fully with the letter and the spirit of the laws and rules that govern us. We value the relationships we have, the diversity of people and thought, and we weigh how our decisions affect those around us.' },
-  { title: 'Ownership', text: 'Goals need leadership and cooperation across every team: ownership of actions, duties, compliance and the continuing development of our people.' },
-  { title: 'Leadership', text: 'We put the interests of the company and its clients ahead of our own, and we help every employee give their best and grow their skills.' },
-  { title: 'Entrepreneurship', text: 'A professional approach, new practices and sound decisions. We understand the risks in our business and never take actions that put the company in danger.' },
-  { title: 'Passion for excellence', text: 'The competitive spirit of the market drives us. We have grown through individual excellence and we believe in teamwork to turn goals into results.' },
-]
-
-/** Company history, from the "Established" line of each unit in the 2026 profile. */
-export const timeline = [
-  { year: '2010', title: 'Knit composite unit opens', text: 'An "A" type knit composite factory on our own land in Ashulia: five storeys, knitting, dyeing and garments.' },
-  { year: '2013', title: 'Green Life Embroidery', text: 'A complete embroidery unit for the group\u2019s own orders, with 48-hour sampling.' },
-  { year: '2014', title: 'Green Life Auto Print', text: 'Six M&R automatic printing machines from the USA bring screen printing in-house.' },
-  { year: '2016', title: 'Green Life Washing', text: 'Garment washing and dyeing on Yilmak and Jiang machines: front-loading, acid, enzyme and 3D effects.' },
-  { year: 'Today', title: '2,800 people, 15M garments', text: 'Exporting to the USA, Europe and Canada with an annual turnover of USD 54 million.' },
-]
-
-/** Capacity tiles on the home page. Figures from the unit tables in the 2026 profile. */
-export const capacities = [
-  { id: 'knitting', value: '12,000', unit: 'kg / day', title: 'Knitting', img: 'knitting-machine' },
-  { id: 'dyeing', value: '12,000', unit: 'kg / day', title: 'Dyeing & finishing', img: 'dyeing' },
-  { id: 'sewing', value: '30,000', unit: 'pcs / day', title: 'Sewing & finishing', img: 'sewing' },
-  { id: 'embroidery', value: '20,000', unit: 'pcs / day', title: 'Embroidery', img: 'embroidery' },
-  { id: 'washing', value: '11,500', unit: 'pcs / day', title: 'Garment washing', img: 'washing-machines' },
-  { id: 'printing', value: '6', unit: 'M&R auto lines', title: 'Printing', img: 'auto-print' },
-  { id: 'cutting', value: '400', unit: 'samples / day', title: 'Sampling & cutting', img: 'cutting' },
-  { id: 'etp', value: 'ETP', unit: 'biological, on site', title: 'Water treatment', img: 'etp' },
-]
-
-export const processSteps = [
-  { title: 'Yarn', text: 'Cotton, organic, recycled and blended yarn in from certified spinners.' },
-  { title: 'Knitting', text: '36 circular and 12 flat knitting machines.' },
-  { title: 'Dyeing', text: 'Fabric dyeing, slitting and finishing.' },
-  { title: 'Cutting', text: 'Marker, spreading and cutting tables.' },
-  { title: 'Print & embroidery', text: 'Auto screen print and multi-head embroidery.' },
-  { title: 'Sewing', text: 'Japanese lines: Brother, Pegasus, Juki, Kansai.' },
-  { title: 'Washing', text: 'Garment wash, dye and dry process.' },
-  { title: 'Finishing & shipping', text: 'Ironing, inspection, packing and FOB / CIF shipment.' },
-]
-
-type Row = [string, string]
-type Machine = { type: string; model: string; qty?: string; origin: string }
 export type Unit = {
   id: string
   name: string
   title: string
   summary: string
   photos: { name: string; alt: string }[]
-  facts: Row[]
-  machines?: Machine[]
+  facts: { label: string; value: string }[]
+  machines: { type: string; model: string; qty: string; origin: string }[]
 }
 
 export const units: Unit[] = [
@@ -146,18 +77,19 @@ export const units: Unit[] = [
       { name: 'knitting-floor', alt: 'Knitting floor with marked walkways' },
     ],
     facts: [
-      ['Legal status', '"A" type knit composite unit'],
-      ['Established', '2010'],
-      ['People', '2,800'],
-      ['Building', 'Self-owned 5-storey complex, 25,000 sq ft floor space'],
-      ['Machines', '36 circular knitting + 12 flat knitting machines'],
-      ['Knitting capacity', '12,000 kg / day'],
-      ['Dyeing capacity', '12,000 kg / day'],
-      ['Garments', '30,000 pcs / day'],
-      ['Sampling', '400 pcs / day, 45-day sample lead time'],
-      ['Production lead time', '90 days'],
-      ['Turnover', 'USD 36 million / year'],
+      { label: 'Legal status', value: '"A" type knit composite unit' },
+      { label: 'Established', value: '2010' },
+      { label: 'People', value: '2,800' },
+      { label: 'Building', value: 'Self-owned 5-storey complex, 25,000 sq ft floor space' },
+      { label: 'Machines', value: '36 circular knitting + 12 flat knitting machines' },
+      { label: 'Knitting capacity', value: '12,000 kg / day' },
+      { label: 'Dyeing capacity', value: '12,000 kg / day' },
+      { label: 'Garments', value: '30,000 pcs / day' },
+      { label: 'Sampling', value: '400 pcs / day, 45-day sample lead time' },
+      { label: 'Production lead time', value: '90 days' },
+      { label: 'Turnover', value: 'USD 36 million / year' },
     ],
+    machines: [],
   },
   {
     id: 'dyeing',
@@ -169,10 +101,11 @@ export const units: Unit[] = [
       { name: 'slitter', alt: 'Slitter machine opening lime green knit fabric' },
     ],
     facts: [
-      ['Product range', 'All kinds of knit fabric and knit fabric dyeing'],
-      ['Capacity', '12,000 kg / day'],
-      ['Process', 'Dyeing, slitting and finishing'],
+      { label: 'Product range', value: 'All kinds of knit fabric and knit fabric dyeing' },
+      { label: 'Capacity', value: '12,000 kg / day' },
+      { label: 'Process', value: 'Dyeing, slitting and finishing' },
     ],
+    machines: [],
   },
   {
     id: 'sewing',
@@ -187,25 +120,25 @@ export const units: Unit[] = [
       { name: 'ironing', alt: 'Ironing and finishing section' },
     ],
     facts: [
-      ['Capacity', '30,000 pcs / day'],
-      ['Sampling', '400 pcs / day'],
-      ['Inspection', 'In-line and final, third-party or buyer-nominated on request'],
-      ['Terms of sale', 'FOB / CIF, confirmed and irrevocable L/C, NFE'],
+      { label: 'Capacity', value: '30,000 pcs / day' },
+      { label: 'Sampling', value: '400 pcs / day' },
+      { label: 'Inspection', value: 'In-line and final, third-party or buyer-nominated on request' },
+      { label: 'Terms of sale', value: 'FOB / CIF, confirmed and irrevocable L/C, NFE' },
     ],
     machines: [
-      { type: 'Brother: auto & manual plain machine, bartack, button stitch, hole', model: 'S-6200A-403, S-1110A-3, KE-430F-0, BE-438F', origin: 'Japan' },
-      { type: 'Pegasus: flat lock medium, small cylinder, overlock, flat bar, bartack', model: 'W600 Plus, W200 Plus, MX series, W1500N, M/700', origin: 'Japan' },
-      { type: 'Kansai Special', model: 'DFB-1404 PMD TS, 312D HW-20', origin: 'Japan' },
-      { type: 'Hashima: thread re-winding, needle detector', model: 'HW-20C, HN 770-G', origin: 'Japan' },
-      { type: 'Nisho: iron, thread suction, spot removing, picoting', model: 'NH-6162, NH-TS5600AM, NH-602AS, NK1302-4W', origin: 'Japan' },
-      { type: 'Naomoto: steam iron', model: 'HSL-620', origin: 'Japan' },
-      { type: 'Kansai', model: 'DFB-1404PSF', origin: 'Japan' },
-      { type: 'MAX: fusing machine', model: '450 CS', origin: 'Japan' },
-      { type: 'Yamada: pull test machine', model: 'FB-30K', origin: 'Japan' },
-      { type: 'KM: cutting machine', model: 'KS-AUV', origin: 'Japan' },
-      { type: 'Hikari: bartack', model: 'HK-430 DH', origin: 'Taiwan' },
-      { type: 'Juki: overlock', model: '6700', origin: 'Japan' },
-      { type: 'Oshima: iron table', model: 'OPB-77A', origin: 'Japan' },
+      { type: 'Brother: auto & manual plain machine, bartack, button stitch, hole', model: 'S-6200A-403, S-1110A-3, KE-430F-0, BE-438F', qty: '', origin: 'Japan' },
+      { type: 'Pegasus: flat lock medium, small cylinder, overlock, flat bar, bartack', model: 'W600 Plus, W200 Plus, MX series, W1500N, M/700', qty: '', origin: 'Japan' },
+      { type: 'Kansai Special', model: 'DFB-1404 PMD TS, 312D HW-20', qty: '', origin: 'Japan' },
+      { type: 'Hashima: thread re-winding, needle detector', model: 'HW-20C, HN 770-G', qty: '', origin: 'Japan' },
+      { type: 'Nisho: iron, thread suction, spot removing, picoting', model: 'NH-6162, NH-TS5600AM, NH-602AS, NK1302-4W', qty: '', origin: 'Japan' },
+      { type: 'Naomoto: steam iron', model: 'HSL-620', qty: '', origin: 'Japan' },
+      { type: 'Kansai', model: 'DFB-1404PSF', qty: '', origin: 'Japan' },
+      { type: 'MAX: fusing machine', model: '450 CS', qty: '', origin: 'Japan' },
+      { type: 'Yamada: pull test machine', model: 'FB-30K', qty: '', origin: 'Japan' },
+      { type: 'KM: cutting machine', model: 'KS-AUV', qty: '', origin: 'Japan' },
+      { type: 'Hikari: bartack', model: 'HK-430 DH', qty: '', origin: 'Taiwan' },
+      { type: 'Juki: overlock', model: '6700', qty: '', origin: 'Japan' },
+      { type: 'Oshima: iron table', model: 'OPB-77A', qty: '', origin: 'Japan' },
     ],
   },
   {
@@ -218,9 +151,9 @@ export const units: Unit[] = [
       { name: 'print-table', alt: 'Printed panels on the print tables' },
     ],
     facts: [
-      ['Established', '2014'],
-      ['People', '270'],
-      ['Nature of business', 'Complete auto print solution for the group'],
+      { label: 'Established', value: '2014' },
+      { label: 'People', value: '270' },
+      { label: 'Nature of business', value: 'Complete auto print solution for the group' },
     ],
     machines: [
       { type: 'Auto printing machine', model: 'M&R', qty: '06', origin: 'USA' },
@@ -235,11 +168,11 @@ export const units: Unit[] = [
     summary: 'A complete embroidery unit since 2013. Special machines and trained operators turn samples around in 48 hours.',
     photos: [{ name: 'embroidery', alt: 'Multi-head embroidery machines in rows' }],
     facts: [
-      ['Established', '2013'],
-      ['People', '110'],
-      ['Production capacity', '20,000 pcs / day'],
-      ['Sampling', '10\u201315 pcs / day, 48-hour lead time'],
-      ['Lead time', '60\u201390 days from order confirmation'],
+      { label: 'Established', value: '2013' },
+      { label: 'People', value: '110' },
+      { label: 'Production capacity', value: '20,000 pcs / day' },
+      { label: 'Sampling', value: '10\u201315 pcs / day, 48-hour lead time' },
+      { label: 'Lead time', value: '60\u201390 days from order confirmation' },
     ],
     machines: [{ type: 'BF multi-head embroidery', model: 'BF-9 needle', qty: '15', origin: 'China' }],
   },
@@ -256,12 +189,12 @@ export const units: Unit[] = [
       { name: 'washing-sample', alt: 'Sample washing room' },
     ],
     facts: [
-      ['Established', '2016'],
-      ['People', '120'],
-      ['Production capacity', '11,500 pcs / day'],
-      ['Sampling', '100\u2013150 pcs / day, 48-hour lead time'],
-      ['Lead time', '60\u201390 days from order confirmation'],
-      ['Turnover', 'USD 18 million / year'],
+      { label: 'Established', value: '2016' },
+      { label: 'People', value: '120' },
+      { label: 'Production capacity', value: '11,500 pcs / day' },
+      { label: 'Sampling', value: '100\u2013150 pcs / day, 48-hour lead time' },
+      { label: 'Lead time', value: '60\u201390 days from order confirmation' },
+      { label: 'Turnover', value: 'USD 18 million / year' },
     ],
     machines: [
       { type: 'Front loading washing', model: 'Yilmak', qty: '05', origin: 'Turkey' },
@@ -286,82 +219,64 @@ export const units: Unit[] = [
     summary: 'Water from dyeing and washing goes through our biological effluent treatment plant before it leaves the site. The ETP sits in a landscaped courtyard inside the factory compound.',
     photos: [{ name: 'etp', alt: 'Biological effluent treatment plant in the factory courtyard' }],
     facts: [
-      ['Type', 'Biological ETP'],
-      ['Licensing', 'As mandated by local environmental regulation'],
+      { label: 'Type', value: 'Biological ETP' },
+      { label: 'Licensing', value: 'As mandated by local environmental regulation' },
     ],
+    machines: [],
   },
 ]
 
-export type ProductCat = 'polo' | 'tee' | 'hoodie'
-export const productCats: { id: ProductCat; label: string; text: string }[] = [
-  { id: 'polo', label: 'Polo shirts', text: 'Pique and jersey polos: solid, striped, printed and colour-blocked, with knitted or woven collars.' },
-  { id: 'tee', label: 'T-shirts', text: 'Single jersey tees with screen print, photo print, foil and embroidery, for men, women and kids.' },
-  { id: 'hoodie', label: 'Hoodies & sweats', text: 'Fleece and French terry hoodies, zip-through jackets, track tops and crew-neck sweatshirts, brushed, washed or dyed to order.' },
+/** Product gallery categories. `cover` and `hover` are the two photos on the home page card. */
+export type ProductCat = { id: string; label: string; singular: string; text: string; cover: string; hover: string }
+export const productCats: ProductCat[] = [
+  { id: 'men', label: 'Men', singular: 'Menswear', text: 'Hoodies, zip jackets, sweatshirts, polos and printed tees in fleece, French terry, pique and jersey.', cover: 'products/men-002', hover: 'products/men-049' },
+  { id: 'women', label: 'Women', singular: 'Womenswear', text: 'Tees, tops, sweatshirts and lounge sets: printed, embroidered, washed or dyed to order.', cover: 'products/women-002', hover: 'products/women-013' },
+  { id: 'boys', label: 'Boys', singular: 'Boys', text: 'Graphic tees, hoodies, sweat sets and polos for kids and teens.', cover: 'products/boys-013', hover: 'products/boys-018' },
+  { id: 'girls', label: 'Girls', singular: 'Girls', text: 'Printed tees, sweatshirts, shorts and co-ord sets for girls.', cover: 'products/girls-004', hover: 'products/girls-019' },
 ]
 
-/** Product shots from the current site (knit-1 \u2026 knit-44), grouped by type. */
-const range = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => a + i)
-export const products: { img: string; cat: ProductCat }[] = [
-  ...range(1, 14).map((n) => ({ img: `knit-${n}`, cat: 'polo' as const })),
-  ...range(15, 28).map((n) => ({ img: `knit-${n}`, cat: 'tee' as const })),
-  ...range(29, 44).map((n) => ({ img: `knit-${n}`, cat: 'hoodie' as const })),
+/** The client's product photos (see scripts/catalog.json), public/images/products/<cat>-NNN.webp */
+const pad = (n: number) => String(n).padStart(3, '0')
+const shots = (cat: string, count: number) => Array.from({ length: count }, (_, i) => ({ img: `products/${cat}-${pad(i + 1)}`, cat, title: '' }))
+export const products: { img: string; cat: string; title: string }[] = [
+  ...shots('men', 60),
+  ...shots('women', 93),
+  ...shots('boys', 29),
+  ...shots('girls', 29),
 ]
 
 export const certifications = [
-  { file: 'rsc', name: 'RMG Sustainability Council' },
-  { file: 'amfori', name: 'amfori' },
-  { file: 'bsci', name: 'amfori BSCI' },
-  { file: 'smeta', name: 'Sedex SMETA' },
-  { file: 'wrap', name: 'WRAP' },
-  { file: 'ctpat', name: 'CTPAT' },
-  { file: 'oeko-100', name: 'OEKO-TEX Standard 100' },
-  { file: 'oeko-step', name: 'OEKO-TEX STeP' },
-  { file: 'gots', name: 'Global Organic Textile Standard' },
-  { file: 'ocs-100', name: 'Organic Content Standard 100' },
-  { file: 'ocs-blended', name: 'Organic Content Standard Blended' },
-  { file: 'grs', name: 'Global Recycled Standard' },
-  { file: 'rcs-100', name: 'Recycled Claim Standard 100' },
-  { file: 'rcs-blended', name: 'Recycled Claim Standard Blended' },
-  { file: 'bci', name: 'Better Cotton Initiative' },
-  { file: 'better-cotton', name: 'Better Cotton' },
-  { file: 'gateway', name: 'ZDHC Gateway' },
-  { file: 'iso', name: 'ISO 14001:2015' },
-  { file: 'higg', name: 'Higg Index' },
+  { logo: 'certs/rsc', name: 'RMG Sustainability Council' },
+  { logo: 'certs/amfori', name: 'amfori' },
+  { logo: 'certs/bsci', name: 'amfori BSCI' },
+  { logo: 'certs/smeta', name: 'Sedex SMETA' },
+  { logo: 'certs/wrap', name: 'WRAP' },
+  { logo: 'certs/ctpat', name: 'CTPAT' },
+  { logo: 'certs/oeko-100', name: 'OEKO-TEX Standard 100' },
+  { logo: 'certs/oeko-step', name: 'OEKO-TEX STeP' },
+  { logo: 'certs/gots', name: 'Global Organic Textile Standard' },
+  { logo: 'certs/ocs-100', name: 'Organic Content Standard 100' },
+  { logo: 'certs/ocs-blended', name: 'Organic Content Standard Blended' },
+  { logo: 'certs/grs', name: 'Global Recycled Standard' },
+  { logo: 'certs/rcs-100', name: 'Recycled Claim Standard 100' },
+  { logo: 'certs/rcs-blended', name: 'Recycled Claim Standard Blended' },
+  { logo: 'certs/bci', name: 'Better Cotton Initiative' },
+  { logo: 'certs/better-cotton', name: 'Better Cotton' },
+  { logo: 'certs/gateway', name: 'ZDHC Gateway' },
+  { logo: 'certs/iso', name: 'ISO 14001:2015' },
+  { logo: 'certs/higg', name: 'Higg Index' },
 ]
 
 /** Client logos from the current site, public/images/clients/client-N.webp */
-export const clients = range(1, 36).map((n) => `client-${n}`)
+export const clients = Array.from({ length: 36 }, (_, i) => ({ logo: `clients/client-${i + 1}`, name: '' }))
 
-export const directors = [
-  { name: 'Abu Faisal Mosabber', role: 'Managing Director', img: 'abu-faisal-mosabber', email: 'saimon@greenlifebd.com' },
-  { name: 'M A Al Hossain', role: 'Director', img: 'ma-al-hossain', email: 'dolon@greenlifebd.com' }, // CONFIRM spelling: profile says "M A AL Hosayen"
-  { name: 'Mahmud Fahmid Husain', role: 'Director', img: 'mahmud-fahmid-husain', email: 'fahmid.husain@greenlifebd.com' },
-]
-
-export const management = [
-  { name: 'Asaduzzaman', role: 'Executive Director, Marketing & Merchandising', phone: '+88 01810-020208', phoneHref: '+8801810020208' },
-  { name: 'R.U.M Shaikat', role: 'General Manager, Green Life Washing', phone: '+88 01713-047982', phoneHref: '+8801713047982', email: 'shaikat@greenlifebd.com' },
-]
-
-export const principles = [
-  { title: 'Legal', text: 'As a group of companies we keep every legal and statutory requirement of the People\u2019s Republic of Bangladesh.' },
-  { title: 'Employment', text: 'Minimum wages, working hours, overtime and related terms follow the prevailing laws of Bangladesh.' },
-  { title: 'Records', text: 'Attendance, pay slips, leave and other records are kept for every worker, so both sides can see them.' },
-  { title: 'Child labour', text: 'Prohibited in all factories. No one under 18 is employed: birth certificates, a doctor\u2019s age assessment and physical appearance are checked before any offer.' },
-  { title: 'Forced labour', text: 'Forced or bonded labour of any kind is strictly prohibited.' },
-  { title: 'Equal opportunity', text: 'Equal opportunity regardless of race, religion, creed, colour, sex, age or national origin. Pregnancy tests before hiring are prohibited.' },
-  { title: 'Security', text: 'Access control, physical, procedural and personnel security, with training for everyone. Unauthorised access to the premises is prevented.' },
-  { title: 'Right of association', text: 'Workers may form lawful associations.' },
-  { title: 'Harassment and abuse', text: 'Not tolerated anywhere in the factory and acted on immediately. Management takes every grievance seriously.' },
-  { title: 'Incentives and promotion', text: 'Existing employees get the first chance at career growth.' },
-  { title: 'Environment quality', text: 'We hold every licence local regulation requires and comply with all environmental rules.' },
-]
-
-export const welfare = [
-  'Full-time doctor and trained nurses with an on-site health centre',
-  'MOU with a private medical centre for emergency care',
-  'Good lighting, ventilation and pure drinking water',
-  'Clear exits, unblocked walkways and firefighting equipment within reach',
-  'Safety equipment for every job that needs it',
-  'Dining hall and adequate toilets for all workers',
+/** Board (with portraits) and management (direct contacts). */
+export type Person = { name: string; role: string; group: 'board' | 'management'; img: string; email: string; phone: string }
+export const people: Person[] = [
+  { name: 'Abu Faisal Mosabber', role: 'Managing Director', group: 'board', img: 'people/abu-faisal-mosabber', email: 'saimon@greenlifebd.com', phone: '' },
+  { name: 'Brigadier General Murad Zaman (retd)', role: 'Deputy Managing Director', group: 'board', img: 'people/murad-zaman', email: '', phone: '' },
+  { name: 'M A Al Hossain', role: 'Director', group: 'board', img: 'people/ma-al-hossain', email: 'dolon@greenlifebd.com', phone: '' },
+  { name: 'Mahmud Fahmid Husain', role: 'Director', group: 'board', img: 'people/mahmud-fahmid-husain', email: 'fahmid.husain@greenlifebd.com', phone: '' },
+  { name: 'Asaduzzaman', role: 'Executive Director, Marketing & Merchandising', group: 'management', img: '', email: '', phone: '+88 01810-020208' },
+  { name: 'R.U.M Shaikat', role: 'General Manager, Green Life Washing', group: 'management', img: '', email: 'shaikat@greenlifebd.com', phone: '+88 01713-047982' },
 ]

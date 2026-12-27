@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { certifications } from '~/data/site'
-const row = [...certifications, ...certifications]
+const row = computed(() => [...certifications, ...certifications])
 </script>
 
 <template>
@@ -9,7 +9,7 @@ const row = [...certifications, ...certifications]
       <img
         v-for="(c, i) in row"
         :key="i"
-        :src="`/images/certs/${c.file}.webp`"
+        :src="imgSrc(c.logo)"
         :alt="i < certifications.length ? c.name : ''"
         :aria-hidden="i >= certifications.length"
         class="h-16 w-auto object-contain grayscale-[35%] transition duration-500 hover:grayscale-0 sm:h-20"

@@ -1,12 +1,17 @@
 import tailwindcss from '@tailwindcss/vite'
 
-const description =
-  'Green Life Knit Composite Ltd. is a knit composite garment exporter in Ashulia, Dhaka: knitting, dyeing, printing, embroidery, washing and sewing under one roof, shipping to the USA, Europe and Canada.'
-
 export default defineNuxtConfig({
   compatibilityDate: '2026-11-01',
   devtools: { enabled: false },
   css: ['~/assets/css/main.css'],
+
+  // NUXT_PUBLIC_API_BASE is the admin panel's API (e.g. https://api.greenlifeknittex.com/api). On Cloudflare set it in
+  // the Worker's Settings > Variables and secrets (read on every request) or in the build's variables (baked in).
+  // Locally it comes from .env. A loopback address is never baked into a production build, so a bundle built on a
+  // laptop cannot point at 127.0.0.1. Without it the site shows its bundled content and the inquiry form opens the
+  // visitor's email app.
+  runtimeConfig: { public: { apiBase: buildApiBase() } },
+
   vite: {
     plugins: [tailwindcss()],
     optimizeDeps: { include: ['gsap', 'gsap/ScrollTrigger', 'gsap/SplitText'] },
@@ -15,20 +20,13 @@ export default defineNuxtConfig({
     pageTransition: { name: 'page', mode: 'out-in' },
     head: {
       htmlAttrs: { lang: 'en' },
-      title: 'Knit Composite Garment Manufacturer in Bangladesh',
-      titleTemplate: '%s | Green Life Knit Composite Ltd.',
       meta: [
         { name: 'viewport', content: 'width=device-width, initial-scale=1, viewport-fit=cover' },
         { name: 'theme-color', content: '#101512' },
-        { name: 'description', content: description },
         { property: 'og:type', content: 'website' },
-        { property: 'og:site_name', content: 'Green Life Knit Composite Ltd.' },
-        { property: 'og:description', content: description },
-        { property: 'og:image', content: '/images/knitting-machine.webp' },
         { name: 'twitter:card', content: 'summary_large_image' },
       ],
       link: [
-        { rel: 'icon', type: 'image/png', href: '/favicon.png' },
         { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
@@ -40,8 +38,18 @@ export default defineNuxtConfig({
       ],
     },
   },
+
+  // Server-rendered on Cloudflare Workers (see ../wrangler.jsonc): every page is built on request from the admin
+  // panel's content, so an edit saved in the admin shows on the live site at the next page load. Nothing is
+  // prerendered, because prerendered pages would be served as static files and miss later edits.
   nitro: {
-    preset: 'static',
-    prerender: { crawlLinks: true, routes: ['/'], autoSubfolderIndex: false },
+    preset: 'cloudflare_module',
+    cloudflare: { deployConfig: false, nodeCompat: true },
   },
 })
+
+function buildApiBase() {
+  const v = (process.env.NUXT_PUBLIC_API_BASE ?? '').trim().replace(/\/+$/, '')
+  if (!v || process.env.NODE_ENV !== 'production') return v
+  return /\/\/(127\.|localhost|0\.0\.0\.0|\[::1\])/.test(v) ? '' : v
+}

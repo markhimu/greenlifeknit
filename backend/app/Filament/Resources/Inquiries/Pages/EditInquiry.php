@@ -1,0 +1,27 @@
+<?php
+
+namespace App\Filament\Resources\Inquiries\Pages;
+
+use App\Filament\Resources\Inquiries\InquiryResource;
+use Filament\Actions\DeleteAction;
+use Filament\Resources\Pages\EditRecord;
+
+class EditInquiry extends EditRecord
+{
+    protected static string $resource = InquiryResource::class;
+
+    public function getTitle(): string
+    {
+        return 'Inquiry '.$this->getRecord()->reference;
+    }
+
+    protected function getHeaderActions(): array
+    {
+        return [DeleteAction::make()];
+    }
+
+    protected function getRedirectUrl(): string
+    {
+        return $this->getResource()::getUrl('index');
+    }
+}

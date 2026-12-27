@@ -105,7 +105,7 @@ const count: Directive<HTMLElement, undefined> = {
   mounted(el) {
     const m = (el.textContent ?? '').match(/^(\D*)([\d,]+)(.*)$/s)
     if (!m || reducedMotion()) return
-    const [, pre, raw, post] = m
+    const [, pre = '', raw = '', post = ''] = m
     const target = Number(raw.replace(/,/g, ''))
     const fmt = (v: number) => (raw.includes(',') ? Math.round(v).toLocaleString('en-US') : String(Math.round(v)))
     // years count from a nearby start instead of from 0

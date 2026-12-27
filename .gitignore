@@ -20,3 +20,7 @@ frontend/raw/video/
 frontend/raw/oldpdf/
 frontend/raw/pdf/
 frontend/raw/site/profile.pdf
+
+# portable PHP toolchain and release builds (local only)
+.tools/
+release/
