@@ -53,7 +53,7 @@ powershell -ExecutionPolicy Bypass -File backend\deploy\build-release.ps1
 
 * এটা ডাটাবেসের টেবিল বানায়, ওয়েবসাইটের সব কনটেন্ট লোড করে, আর প্রথম admin account বানায়।
 * পেজে লেখা থাকবে `Admin account: <email> / <password>`। **পাসওয়ার্ডটা লিখে রাখুন**, এটা আর দেখানো হবে না।
-* এরপর লিংকটা নিজে থেকেই বন্ধ হয়ে যায়। নিরাপত্তার জন্য `.env` থেকে `INSTALL_TOKEN` লাইনটা মুছে দিন।
+* এরপর `.env` থেকে `INSTALL_TOKEN` লাইনটা মুছে দিন। লাইনটা না থাকলে লিংক কাজ করে না। পরে আবার খুললে লিংকটা শুধু ডাটাবেস আপডেট চালায়, কনটেন্ট বা account বদলায় না।
 
 Terminal থাকলে লিংকের বদলে এটা চালাতে পারেন: `cd ~/greenlife-api && php artisan migrate --seed --force`
 

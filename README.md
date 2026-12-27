@@ -18,6 +18,7 @@ backend/               admin panel (/admin) and API (/api), runs on cPanel
   database/seeders/      content.json = the website's content, loaded by `php artisan db:seed`
   deploy/                build-release.ps1 and the production .env template
 DEPLOY-BN.md           step-by-step go-live guide (Bangla): cPanel + Cloudflare
+PROJECT-GUIDE-BN.md    whole-project guide (Bangla): running it, what to edit where, updating later
 start-local.cmd        starts admin + API (8200) and the website (3000) on Windows
 wrangler.jsonc         Cloudflare Workers deploy config
 product image/         the client's product photos (sorted into men / women / boys / girls by scripts/catalog.json)

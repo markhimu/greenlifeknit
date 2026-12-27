@@ -23,7 +23,7 @@ class InstallTest extends TestCase
         $this->get('/install/anything')->assertNotFound();
     }
 
-    public function test_the_setup_link_needs_the_right_token_and_runs_once(): void
+    public function test_the_setup_link_needs_the_right_token_and_seeds_only_once(): void
     {
         Storage::fake('public');
         @unlink(storage_path('app/installed'));
@@ -34,6 +34,10 @@ class InstallTest extends TestCase
         $this->assertSame(1, User::count());
         $this->assertDatabaseCount('products', 211);
 
-        $this->get('/install/secret-token-123')->assertNotFound();
+        // a second visit (after uploading a newer release) only migrates: no second admin, content untouched
+        \App\Models\Product::query()->limit(1)->delete();
+        $this->get('/install/secret-token-123')->assertOk()->assertSee('Update finished');
+        $this->assertSame(1, User::count());
+        $this->assertDatabaseCount('products', 210);
     }
 }
